@@ -1,0 +1,17 @@
+﻿codigo_ibge,grupo,codigos_acao_plano,ids_medida_modelo,qualidade_correspondencia,status,fonte
+2304400,BRT,K,1;2,boa,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2304400,Faixas exclusivas de ônibus,L,3,boa,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2304400,Trilhos urbanos (metrô x VLT/VLP),M,9;10,fraca,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2304400,Rede cicloviária,N,11;12,boa,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2304400,Eletrificação da frota,O,4;5;6;7;8,média,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2304400,Eletricidade renovável x FV distribuída,A,13,fraca,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2304400,Eficiência energética x iluminação LED,B,14,fraca,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2304400,Resíduos sólidos (metano de aterro e desvio),F;G,18;19,média,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2304400,Efluentes (ETEs),H,20,média,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2611606,Eletricidade renovável x FV distribuída,E-M1,13,fraca,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2611606,Redução de consumo x iluminação LED,E-M3,14,fraca,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2611606,Resíduos sólidos,S-M1;S-M2,18;19,média,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2611606,Efluentes,S-M3,20,média,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2611606,"Mudança modal (coletivo, trilhos e bicicleta)",M-M1,1;3;9;10;11;12,média,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2611606,Eletrificação do transporte público,M-M2,2;4;5,boa,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
+2613909,Iluminação pública LED,5.1,14,boa,provisório,julgamento do agente VALIDACAO (leitura dos nomes das ações); não elicitado com especialistas
