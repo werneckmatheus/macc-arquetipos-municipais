@@ -1,0 +1,953 @@
+{
+ "versao": "v2 (provisório)",
+ "rio": 3304557,
+ "rsuPerCapitaRio": 0.5334691841154396,
+ "arquetipos": {
+  "1": "Grandes centros urbanos e metrópoles",
+  "2": "Polos industriais e do agronegócio, de renda alta e muito motorizados",
+  "3": "Pequenas cidades do Sudeste e Sul com saneamento em rede",
+  "4": "Municípios rurais do Sul, agropecuários e motorizados, sem rede de esgoto",
+  "5": "Pequenas cidades de baixa renda em urbanização, saneamento parcial",
+  "6": "Municípios rurais de baixa renda e saneamento precário",
+  "7": "Fronteira agropecuária de baixa densidade e alta emissão de uso da terra",
+  "8": "Enclaves de energia e indústria pesada, de alta emissão per capita"
+ },
+ "medidas": [
+  {
+   "id": 1,
+   "nome": "Expansão da frota BRT (Euro VI)",
+   "setor": "Transportes",
+   "ind": "pend",
+   "el": "SNCNNNNN",
+   "comp": "Municipal",
+   "abat": 74.16,
+   "mac": -4356.0,
+   "popMin": 500000,
+   "coefBase": null,
+   "coefTeto": null,
+   "fixaRioBase": 300.0,
+   "fixaRioTeto": 300.0,
+   "teto": "pas"
+  },
+  {
+   "id": 2,
+   "nome": "Eletrificação do BRT",
+   "setor": "Transportes",
+   "ind": "pend",
+   "el": "SNCNNNNN",
+   "comp": "Municipal",
+   "abat": 135.62745098,
+   "mac": -418.0,
+   "popMin": 500000,
+   "coefBase": null,
+   "coefTeto": null,
+   "fixaRioBase": 102.0,
+   "fixaRioTeto": 488.0,
+   "teto": "pas"
+  },
+  {
+   "id": 3,
+   "nome": "Ampliação do BRS",
+   "setor": "Transportes",
+   "ind": "oni",
+   "el": "SSSNCNNN",
+   "comp": "Municipal",
+   "abat": 145.69,
+   "mac": -709.0,
+   "popMin": 100000,
+   "coefBase": 0.0053361792956243,
+   "coefTeto": 0.0092209178228388,
+   "fixaRioBase": null,
+   "fixaRioTeto": null,
+   "teto": "pas"
+  },
+  {
+   "id": 4,
+   "nome": "Eletrificação dos ônibus municipais (SPPO)",
+   "setor": "Transportes",
+   "ind": "oni",
+   "el": "SSSCCNNC",
+   "comp": "Municipal",
+   "abat": 75.701,
+   "mac": 776.0,
+   "popMin": null,
+   "coefBase": 0.0533617929562433,
+   "coefTeto": 0.211632870864461,
+   "fixaRioBase": null,
+   "fixaRioTeto": null,
+   "teto": "pas"
+  },
+  {
+   "id": 5,
+   "nome": "Eletrificação do ônibus escolar",
+   "setor": "Transportes",
+   "ind": "pend",
+   "el": "SSSSSSSS",
+   "comp": "Municipal",
+   "abat": 44.98148148,
+   "mac": 1545.0,
+   "popMin": null,
+   "coefBase": null,
+   "coefTeto": null,
+   "fixaRioBase": 54.0,
+   "fixaRioTeto": 270.0,
+   "teto": "pas"
+  },
+  {
+   "id": 6,
+   "nome": "Eletrificação de táxis",
+   "setor": "Transportes",
+   "ind": "urb",
+   "el": "SSSSCNNS",
+   "comp": "Compartilhada",
+   "abat": 13.0672,
+   "mac": -800.0,
+   "popMin": null,
+   "coefBase": 0.0008049944431233,
+   "coefTeto": 0.0055554276508829,
+   "fixaRioBase": null,
+   "fixaRioTeto": null,
+   "teto": "pas"
+  },
+  {
+   "id": 7,
+   "nome": "Eletropostos públicos",
+   "setor": "Transportes",
+   "ind": "aut",
+   "el": "SSSSCNNS",
+   "comp": "Compartilhada",
+   "abat": 76.45,
+   "mac": -2949.0,
+   "popMin": null,
+   "coefBase": 4.545316119918166e-05,
+   "coefTeto": 0.0004077148559566,
+   "fixaRioBase": null,
+   "fixaRioTeto": null,
+   "teto": "pas"
+  },
+  {
+   "id": 8,
+   "nome": "Hubs logísticos com caminhões elétricos",
+   "setor": "Transportes",
+   "ind": "cam",
+   "el": "SCNNNNNN",
+   "comp": "Compartilhada",
+   "abat": 12.1825,
+   "mac": -2450.0,
+   "popMin": 100000,
+   "coefBase": 0.0153603932260665,
+   "coefTeto": 0.1152029491954994,
+   "fixaRioBase": null,
+   "fixaRioTeto": null,
+   "teto": "car"
+  },
+  {
+   "id": 9,
+   "nome": "Extensão do VLT",
+   "setor": "Transportes",
+   "ind": "pend",
+   "el": "SNNNNNNN",
+   "comp": "Municipal",
+   "abat": 259.89208633,
+   "mac": 22252.0,
+   "popMin": 500000,
+   "coefBase": null,
+   "coefTeto": null,
+   "fixaRioBase": 27.8,
+   "fixaRioTeto": 27.8,
+   "teto": "pas"
+  },
+  {
+   "id": 10,
+   "nome": "VLP elétrico guiado",
+   "setor": "Transportes",
+   "ind": "pend",
+   "el": "SNNNNNNN",
+   "comp": "Municipal",
+   "abat": 34.47533929,
+   "mac": 28393.0,
+   "popMin": 500000,
+   "coefBase": null,
+   "coefTeto": null,
+   "fixaRioBase": 60.42,
+   "fixaRioTeto": 60.42,
+   "teto": "pas"
+  },
+  {
+   "id": 11,
+   "nome": "Ciclovias",
+   "setor": "Transportes",
+   "ind": "urb",
+   "el": "SSSSSCNS",
+   "comp": "Municipal",
+   "abat": 2.86342376,
+   "mac": -3706.0,
+   "popMin": null,
+   "coefBase": 0.0001721078119397,
+   "coefTeto": 0.0001721078119397,
+   "fixaRioBase": null,
+   "fixaRioTeto": null,
+   "teto": "pas"
+  },
+  {
+   "id": 12,
+   "nome": "Bicicletas compartilhadas",
+   "setor": "Transportes",
+   "ind": "urb",
+   "el": "SCCNNNNN",
+   "comp": "Municipal",
+   "abat": 0.16432553,
+   "mac": 7143.0,
+   "popMin": 100000,
+   "coefBase": 0.0007220800154816,
+   "coefTeto": 0.0007220800154816,
+   "fixaRioBase": null,
+   "fixaRioTeto": null,
+   "teto": "pas"
+  },
+  {
+   "id": 13,
+   "nome": "Geração fotovoltaica distribuída",
+   "setor": "Energia estacionária",
+   "ind": "pop",
+   "el": "SSSSSSSS",
+   "comp": "Municipal",
+   "abat": 66.02898551,
+   "mac": -8145.0,
+   "popMin": null,
+   "coefBase": 6.665353989061414e-05,
+   "coefTeto": 0.0002666141595624,
+   "fixaRioBase": null,
+   "fixaRioTeto": null,
+   "teto": null
+  },
+  {
+   "id": 14,
+   "nome": "Iluminação pública LED",
+   "setor": "Energia estacionária",
+   "ind": "urb",
+   "el": "SSSSSSSS",
+   "comp": "Municipal",
+   "abat": 0.04003077,
+   "mac": -2518.0,
+   "popMin": null,
+   "coefBase": 0.0104649277606036,
+   "coefTeto": 0.0128799110899737,
+   "fixaRioBase": null,
+   "fixaRioTeto": null,
+   "teto": null
+  },
+  {
+   "id": 15,
+   "nome": "Backup a gás natural em data centers",
+   "setor": "Energia estacionária",
+   "ind": "pend",
+   "el": "SNNNNNNN",
+   "comp": "Outras esferas",
+   "abat": 1.543125,
+   "mac": 63659.0,
+   "popMin": null,
+   "coefBase": null,
+   "coefTeto": null,
+   "fixaRioBase": 3200.0,
+   "fixaRioTeto": 3200.0,
+   "teto": null
+  },
+  {
+   "id": 16,
+   "nome": "Shore power",
+   "setor": "Energia estacionária",
+   "ind": "pend",
+   "el": "CCNNNNNN",
+   "comp": "Outras esferas",
+   "abat": 118.41666667,
+   "mac": 66.0,
+   "popMin": null,
+   "coefBase": null,
+   "coefTeto": null,
+   "fixaRioBase": 84.0,
+   "fixaRioTeto": 121.0,
+   "teto": null
+  },
+  {
+   "id": 17,
+   "nome": "Compressão de purgas de gás (Purga Zero)",
+   "setor": "Energia estacionária",
+   "ind": "pend",
+   "el": "SCCNNNNN",
+   "comp": "Outras esferas",
+   "abat": 0.0206825,
+   "mac": -64.58,
+   "popMin": null,
+   "coefBase": null,
+   "coefTeto": null,
+   "fixaRioBase": 2000000.0,
+   "fixaRioTeto": 6665716.0,
+   "teto": null
+  },
+  {
+   "id": 18,
+   "nome": "Tratamento de resíduos com recuperação energética",
+   "setor": "Resíduos",
+   "ind": "rsu",
+   "el": "SCCCCCCC",
+   "comp": "Municipal",
+   "abat": 0.549,
+   "mac": 237.0,
+   "popMin": null,
+   "coefBase": 0.3333333333333333,
+   "coefTeto": 1.0000000000000002,
+   "fixaRioBase": null,
+   "fixaRioTeto": null,
+   "teto": "dis"
+  },
+  {
+   "id": 19,
+   "nome": "Biometanização de grandes geradores",
+   "setor": "Resíduos",
+   "ind": "rsu",
+   "el": "SSSCCNNC",
+   "comp": "Compartilhada",
+   "abat": 1.089,
+   "mac": 649.0,
+   "popMin": null,
+   "coefBase": 0.0027397260273972,
+   "coefTeto": 0.0353613394216134,
+   "fixaRioBase": null,
+   "fixaRioTeto": null,
+   "teto": "dis"
+  },
+  {
+   "id": 20,
+   "nome": "Universalização do esgotamento sanitário",
+   "setor": "Saneamento",
+   "ind": "pre",
+   "el": "SSSSSSSS",
+   "comp": "Compartilhada",
+   "abat": 0.14220333,
+   "mac": 293.0,
+   "popMin": null,
+   "coefBase": 0.6939605996929918,
+   "coefTeto": 1.0,
+   "fixaRioBase": null,
+   "fixaRioTeto": null,
+   "teto": "efl"
+  },
+  {
+   "id": 21,
+   "nome": "Urbanização de assentamentos precários",
+   "setor": "Saneamento e habitação",
+   "ind": "pend",
+   "el": "SCCNCNNN",
+   "comp": "Municipal",
+   "abat": 0.45028,
+   "mac": 4664.0,
+   "popMin": null,
+   "coefBase": null,
+   "coefTeto": null,
+   "fixaRioBase": 50000.0,
+   "fixaRioTeto": 519030.0,
+   "teto": "efl"
+  },
+  {
+   "id": 22,
+   "nome": "Reflorestamento de Mata Atlântica",
+   "setor": "Soluções baseadas na natureza",
+   "ind": "pend",
+   "el": "SSSSSSSS",
+   "comp": "Municipal",
+   "abat": 10.33583333,
+   "mac": 388.0,
+   "popMin": null,
+   "coefBase": null,
+   "coefTeto": null,
+   "fixaRioBase": 1200.0,
+   "fixaRioTeto": 8000.0,
+   "teto": null
+  }
+ ],
+ "mcda": {
+  "aviso": "pesos ilustrativos, notas provisórias",
+  "criterios": [
+   "C1",
+   "C2",
+   "C3",
+   "C4",
+   "C5",
+   "C6"
+  ],
+  "sentidos": [
+   "min",
+   "max",
+   "max",
+   "max",
+   "max",
+   "max"
+  ],
+  "pesos_iguais": [
+   0.16666666666666666,
+   0.16666666666666666,
+   0.16666666666666666,
+   0.16666666666666666,
+   0.16666666666666666,
+   0.16666666666666666
+  ],
+  "notas": {
+   "3": [
+    3,
+    4,
+    1,
+    5
+   ],
+   "4": [
+    5,
+    3,
+    1,
+    2
+   ],
+   "6": [
+    3,
+    2,
+    1,
+    2
+   ],
+   "7": [
+    2,
+    1,
+    1,
+    3
+   ],
+   "8": [
+    4,
+    2,
+    1,
+    2
+   ],
+   "11": [
+    3,
+    4,
+    1,
+    5
+   ],
+   "12": [
+    2,
+    2,
+    1,
+    4
+   ],
+   "13": [
+    1,
+    3,
+    2,
+    4
+   ],
+   "14": [
+    1,
+    3,
+    1,
+    5
+   ],
+   "18": [
+    2,
+    3,
+    2,
+    2
+   ],
+   "19": [
+    2,
+    2,
+    1,
+    3
+   ],
+   "20": [
+    2,
+    5,
+    4,
+    3
+   ]
+  },
+  "mac": {
+   "3": -709.0,
+   "4": 776.0,
+   "6": -800.0,
+   "7": -2949.0,
+   "8": -2450.0,
+   "11": -3706.0,
+   "12": 7143.0,
+   "13": -8145.0,
+   "14": -2518.0,
+   "18": 237.0,
+   "19": 649.0,
+   "20": 293.0
+  },
+  "limiares": "C1 e C2: linear, p = P90 − P10 da carteira do arquétipo, q = 5% de p; C3–C6: em V, p = 4",
+  "arquetipos": {
+   "A1": {
+    "ids": [
+     3,
+     4,
+     6,
+     7,
+     8,
+     11,
+     12,
+     13,
+     14,
+     18,
+     19,
+     20
+    ],
+    "c2": [
+     321775.10101387405,
+     1914661.6851654216,
+     1308851.9203575812,
+     172090.07527498028,
+     295839.6222879306,
+     61319.88073162727,
+     12875.270396387808,
+     561416.5532645378,
+     52124.90452756555,
+     12203484.937429354,
+     199361.5150876044,
+     1304637.1175059008
+    ],
+    "conferencia_python": {
+     "pos_mac": [
+      7,
+      11,
+      6,
+      3,
+      5,
+      2,
+      12,
+      1,
+      4,
+      8,
+      10,
+      9
+     ],
+     "pos_promethee_pesos_iguais": [
+      5,
+      4,
+      9,
+      10,
+      8,
+      2,
+      12,
+      3,
+      7,
+      6,
+      11,
+      1
+     ],
+     "fluxo_liquido_pesos_iguais": [
+      0.078288,
+      0.086619,
+      -0.054783,
+      -0.129959,
+      -0.045671,
+      0.161241,
+      -0.276706,
+      0.144277,
+      -0.014757,
+      0.071235,
+      -0.201439,
+      0.181655
+     ]
+    }
+   },
+   "A2": {
+    "ids": [
+     3,
+     4,
+     6,
+     7,
+     8,
+     11,
+     12,
+     13,
+     14,
+     18,
+     19,
+     20
+    ],
+    "c2": [
+     10583.904268943435,
+     389674.3311099253,
+     164312.58559414596,
+     23423.934984707284,
+     11406.386659498485,
+     7698.065758719017,
+     315.23625029191123,
+     79398.34853467126,
+     6543.733254738538,
+     1652298.0751939164,
+     26942.93793208422,
+     406798.4615051101
+    ],
+    "conferencia_python": {
+     "pos_mac": [
+      7,
+      11,
+      6,
+      3,
+      5,
+      2,
+      12,
+      1,
+      4,
+      8,
+      10,
+      9
+     ],
+     "pos_promethee_pesos_iguais": [
+      6,
+      4,
+      9,
+      10,
+      8,
+      2,
+      12,
+      3,
+      7,
+      5,
+      11,
+      1
+     ],
+     "fluxo_liquido_pesos_iguais": [
+      0.066165,
+      0.08491,
+      -0.099262,
+      -0.128979,
+      -0.055596,
+      0.166694,
+      -0.269532,
+      0.134381,
+      -0.008891,
+      0.071235,
+      -0.201909,
+      0.240785
+     ]
+    }
+   },
+   "A3": {
+    "ids": [
+     4,
+     6,
+     7,
+     11,
+     13,
+     14,
+     18,
+     19,
+     20
+    ],
+    "c2": [
+     164921.98573802513,
+     55377.86672571555,
+     8152.213916036218,
+     2594.5221582449167,
+     28095.4170770036,
+     2206.67010170091,
+     578364.5493629231,
+     9429.433254827803,
+     114315.24133606035
+    ],
+    "conferencia_python": {
+     "pos_mac": [
+      9,
+      5,
+      3,
+      2,
+      1,
+      4,
+      6,
+      8,
+      7
+     ],
+     "pos_promethee_pesos_iguais": [
+      5,
+      7,
+      8,
+      1,
+      3,
+      6,
+      4,
+      9,
+      2
+     ],
+     "fluxo_liquido_pesos_iguais": [
+      0.029017,
+      -0.141355,
+      -0.147794,
+      0.157634,
+      0.126639,
+      -0.021757,
+      0.059649,
+      -0.209048,
+      0.147014
+     ]
+    }
+   },
+   "A4": {
+    "ids": [
+     4,
+     6,
+     7,
+     11,
+     13,
+     14,
+     18,
+     19,
+     20
+    ],
+    "c2": [
+     117315.73929041348,
+     27696.585675561557,
+     6385.286257280476,
+     1297.5885995069154,
+     20068.524744514616,
+     1103.1356290970575,
+     356473.33708390617,
+     5812.522162805477,
+     225865.17884880168
+    ],
+    "conferencia_python": {
+     "pos_mac": [
+      9,
+      5,
+      3,
+      2,
+      1,
+      4,
+      6,
+      8,
+      7
+     ],
+     "pos_promethee_pesos_iguais": [
+      5,
+      8,
+      7,
+      2,
+      3,
+      6,
+      4,
+      9,
+      1
+     ],
+     "fluxo_liquido_pesos_iguais": [
+      -0.004756,
+      -0.1622,
+      -0.150218,
+      0.155419,
+      0.119127,
+      -0.023902,
+      0.048131,
+      -0.21213,
+      0.230527
+     ]
+    }
+   },
+   "A5": {
+    "ids": [
+     3,
+     4,
+     6,
+     7,
+     11,
+     13,
+     14,
+     18,
+     19,
+     20
+    ],
+    "c2": [
+     2102.942636072572,
+     284809.5209738305,
+     177499.4191703174,
+     11369.791188668754,
+     8315.870607030456,
+     106151.33497211356,
+     7069.273335016532,
+     1870280.5287812257,
+     30495.54389962268,
+     1207165.3302265615
+    ],
+    "conferencia_python": {
+     "pos_mac": [
+      6,
+      10,
+      5,
+      3,
+      2,
+      1,
+      4,
+      7,
+      9,
+      8
+     ],
+     "pos_promethee_pesos_iguais": [
+      4,
+      7,
+      9,
+      8,
+      2,
+      3,
+      6,
+      5,
+      10,
+      1
+     ],
+     "fluxo_liquido_pesos_iguais": [
+      0.05456,
+      -0.055584,
+      -0.158601,
+      -0.146215,
+      0.158536,
+      0.117266,
+      -0.021357,
+      0.037373,
+      -0.217775,
+      0.231796
+     ]
+    }
+   },
+   "A6": {
+    "ids": [
+     11,
+     13,
+     14,
+     18,
+     20
+    ],
+    "c2": [
+     3390.8828222924794,
+     62896.839063142965,
+     2882.416620308176,
+     761021.5919271739,
+     1060619.130619269
+    ],
+    "conferencia_python": {
+     "pos_mac": [
+      2,
+      1,
+      3,
+      4,
+      5
+     ],
+     "pos_promethee_pesos_iguais": [
+      2,
+      3,
+      5,
+      4,
+      1
+     ],
+     "fluxo_liquido_pesos_iguais": [
+      0.044848,
+      0.012014,
+      -0.146299,
+      -0.110954,
+      0.20039
+     ]
+    }
+   },
+   "A7": {
+    "ids": [
+     13,
+     14,
+     18,
+     20
+    ],
+    "c2": [
+     25587.122149474875,
+     1639.174304604213,
+     399948.6376992687,
+     385950.8606541135
+    ],
+    "conferencia_python": {
+     "pos_mac": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "pos_promethee_pesos_iguais": [
+      2,
+      4,
+      3,
+      1
+     ],
+     "fluxo_liquido_pesos_iguais": [
+      0.010891,
+      -0.156532,
+      -0.06457,
+      0.210211
+     ]
+    }
+   },
+   "A8": {
+    "ids": [
+     4,
+     6,
+     7,
+     11,
+     13,
+     14,
+     18,
+     19,
+     20
+    ],
+    "c2": [
+     56585.89156883671,
+     19898.371885763176,
+     2226.117979588804,
+     932.2412809351353,
+     10157.593434116132,
+     792.4507873404307,
+     198878.99252388487,
+     3242.4466331089243,
+     80770.32054667985
+    ],
+    "conferencia_python": {
+     "pos_mac": [
+      9,
+      5,
+      3,
+      2,
+      1,
+      4,
+      6,
+      8,
+      7
+     ],
+     "pos_promethee_pesos_iguais": [
+      5,
+      7,
+      8,
+      2,
+      3,
+      6,
+      4,
+      9,
+      1
+     ],
+     "fluxo_liquido_pesos_iguais": [
+      0.006543,
+      -0.149805,
+      -0.151847,
+      0.154474,
+      0.121204,
+      -0.024898,
+      0.059649,
+      -0.212697,
+      0.197377
+     ]
+    }
+   }
+  }
+ },
+ "esgotoRioTabela": {
+  "b": 213305.0,
+  "t": 307373.0
+ }
+}

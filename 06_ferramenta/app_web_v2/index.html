@@ -1,0 +1,316 @@
+<meta charset="utf-8">
+<title>MACC municipais por arquétipo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: protótipo de ferramenta de apoio à decisão, para banca e colegas
+   IDEA página de análise de jornal econômico: um município em foco, a curva como gráfico principal
+   PICTURE a MACC sintética do município escolhido, larga, com barras por setor; ao lado, o mapa dos arquétipos
+   COLOUR branco, tinta #121212, vermelho #e3120b para a seleção, ardósia #2e6f8e, painéis #e3ecf0
+   TYPE Source Serif 4 600 nos títulos + Inter no texto
+   LAYOUT laptop: título e busca no topo; curva larga à esquerda, mapa e números à direita; tabela abaixo. Telefone: título, curva, números, mapa, tabela */
+/* v2: mesma identidade do v1; tokens declarados em :root e redefinidos nos dois blocos escuros */
+:root{--bg:#ffffff;--ink:#121212;--mute:#5b6670;--rule:#d5dde2;--panel:#e3ecf0;--red:#e3120b;--slate:#2e6f8e;--okbg:#dcefe5;--okfg:#1d5c3f;--warnbg:#fbeec3;--warnfg:#6b5100}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10191e;--ink:#e9eef1;--mute:#9fb0bb;--rule:#2a3a44;--panel:#17252d;--red:#ff5a52;--slate:#6fb0cf;--okbg:#173d2c;--okfg:#a9dcc1;--warnbg:#4a3c0c;--warnfg:#f0d98a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10191e;--ink:#e9eef1;--mute:#9fb0bb;--rule:#2a3a44;--panel:#17252d;--red:#ff5a52;--slate:#6fb0cf;--okbg:#173d2c;--okfg:#a9dcc1;--warnbg:#4a3c0c;--warnfg:#f0d98a;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{padding-inline:clamp(0px,4vw,48px)}
+.wrap{max-width:1336px;margin:0 auto}
+.tab{display:inline-block;background:#e3120b;color:#fff;font:600 13px Inter,sans-serif;padding:3px 10px;margin-bottom:12px}
+h1{font:600 clamp(30px,4.2vw,46px)/1.05 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0 0 10px}
+h2{font:600 22px/1.2 "Source Serif 4",Georgia,serif;margin:0 0 4px}
+.lede{color:var(--mute);max-width:70ch;margin:0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:end;border-bottom:1px solid var(--ink);padding-bottom:18px}
+.pick{display:flex;flex-direction:column;gap:6px;width:min(360px,100%)}
+.pick label{font-size:13px;color:var(--mute)}
+.pick input{font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:0;width:100%}
+.presets{display:flex;flex-wrap:wrap;gap:6px}
+.presets button{font:500 13px Inter,sans-serif;border:1px solid var(--rule);background:transparent;color:var(--ink);padding:6px 10px;cursor:pointer;min-height:36px}
+.presets button:hover,.presets button:focus-visible{border-color:var(--ink)}
+.presets button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.main{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;margin-top:22px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline;border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:8px}
+.arq{font-size:14px;color:var(--mute)}
+.arq b{color:var(--ink);font-weight:600}
+.fig{position:relative;min-height:380px}
+#curva{min-height:470px}
+.fig>svg,.fig>canvas{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:12px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mute);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.kpi{background:var(--panel);padding:12px 14px}
+.kpi span{display:block;font-size:13px;color:var(--mute)}
+.kpi strong{font:600 clamp(22px,2.4vw,28px)/1.15 "Source Serif 4",Georgia,serif;white-space:nowrap}
+.kpi small{display:block;font-size:13px;color:var(--mute)}
+.mapbox{margin-top:16px}
+.mapbox .fig{min-height:0;aspect-ratio:1/1.02}
+.mapbox canvas{cursor:crosshair}
+.note{font-size:13px;color:var(--mute);margin:6px 0 0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--mute);border-bottom:1px solid var(--ink);padding:8px 6px}
+td{border-bottom:1px solid var(--rule);padding:8px 6px;vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+td.n{white-space:nowrap}
+tr.hl td{background:var(--panel)}
+tr.zero td{color:var(--mute)}
+.sw{display:inline-block;width:10px;height:10px;margin-right:8px}
+.el{display:inline-block;min-width:24px;text-align:center;font-size:12px;font-weight:600;padding:1px 6px}
+.el.S{background:var(--okbg);color:var(--okfg)}.el.C{background:var(--warnbg);color:var(--warnfg)}.el.N{background:var(--panel);color:var(--mute)}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;max-width:260px;line-height:1.35;z-index:3}
+.method{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid var(--ink);padding-top:18px}
+.method p{margin:4px 0 0;font-size:15px}
+.seg{display:inline-flex;border:1px solid var(--ink)}
+.seg button{font:500 13px Inter,sans-serif;background:transparent;color:var(--ink);border:0;padding:7px 12px;min-height:36px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--ink)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.tools{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.tools span{font-size:13px;color:var(--mute)}
+.warn{display:inline-block;background:var(--warnbg);color:var(--warnfg);font:600 13px Inter,sans-serif;padding:4px 10px;margin:8px 0 0}
+.cut{font-size:12px;color:var(--mute);white-space:nowrap}
+.exc{border-left:3px solid var(--red);background:var(--panel);padding:10px 14px;font-size:14px;margin:12px 0 0;max-width:90ch}
+#slope{min-height:0}
+#slope svg{position:static;display:block;width:100%;height:auto}
+#slope text{font-size:13px}
+#slope text.k{fill:var(--ink);font-weight:600}
+td.d{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.method{grid-template-columns:minmax(0,1fr)}.mapbox .fig{aspect-ratio:auto;height:min(92vw,460px)}}
+@media(max-width:600px){td:first-child{max-width:42vw}.cut{display:block}.top{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}table{font-size:13px}th,td{padding:6px 4px}.hide-sm{display:none}}
+</style>
+
+<div class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <div class="tab">Protótipo v2 · tese de doutorado PPE/COPPE</div>
+      <h1>MACC sintética por município</h1>
+      <p class="lede">Escolha um dos 5.570 municípios. A página identifica o arquétipo, filtra as medidas elegíveis da MACC do Rio de Janeiro e calcula o potencial pelo estoque local de cada medida, limitado pelas emissões do município no SEEG.</p>
+    </div>
+    <div class="pick">
+      <label for="busca">Município</label>
+      <input id="busca" list="lista" placeholder="Digite o nome, ex.: Sorriso" autocomplete="off">
+      <datalist id="lista"></datalist>
+      <div class="presets" id="presets"></div>
+    </div>
+  </div>
+
+  <div class="main">
+    <section>
+      <div class="head"><h2 id="nome">Carregando…</h2><div class="arq" id="arq"></div></div>
+      <div class="tools"><div class="seg" id="ref" role="group" aria-label="Referência do potencial"><button type="button" id="refBase" data-r="b" aria-pressed="true">Escala base</button><button type="button" id="refTeto" data-r="t" aria-pressed="false">Teto do Scale-Up</button></div><span id="refNota"></span></div>
+      <div class="fig" id="curva"><svg></svg></div>
+      <div class="legend" id="legSetor"></div>
+      <p class="note">Barras ordenadas pelo custo marginal; a largura é o abatimento anual. Eixo vertical limitado a ±R$ 4.000/tCO₂e; barras cortadas mostram o valor no topo.</p>
+    </section>
+    <aside>
+      <div class="kpis" id="kpis"></div>
+      <div class="mapbox">
+        <div class="fig"><canvas id="mapa" aria-label="Mapa dos municípios por arquétipo; clique para escolher um município"></canvas></div>
+        <div class="legend" id="legArq"></div>
+        <p class="note">Clique no mapa para escolher o município mais próximo.</p>
+      </div>
+    </aside>
+  </div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap">
+  <h2>As medidas neste município</h2>
+  <p class="lede">Elegibilidade do arquétipo: S = elegível, C = condicional (consórcio ou avaliação caso a caso), N = não elegível. Regras herdadas do v1, provisórias.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Medida</th><th>Elegível</th><th class="n" id="thB">Potencial, escala base (tCO₂e/ano)</th><th class="n" id="thT">Potencial, teto (tCO₂e/ano)</th><th class="n">MAC (R$/tCO₂e)</th><th class="hide-sm">Competência</th></tr></thead>
+    <tbody id="tab"></tbody>
+  </table></div>
+  <p class="note">“teto SEEG” marca as medidas cortadas pelas emissões do subsetor no município (SEEG 14, 2025). “sem indicador” marca as dez medidas ainda sem indicador de estoque nacional.</p>
+  <p class="exc" id="excecao" hidden></p>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap">
+  <h2>Priorização multicritério</h2>
+  <p class="lede" id="mcLede">Ordem das medidas no arquétipo do município: só pelo custo marginal (MAC) e pelo PROMETHEE II com seis critérios e pesos iguais.</p>
+  <div class="warn">pesos ilustrativos, notas provisórias</div>
+  <div class="fig" id="slope"><svg role="img" aria-label="Posição de cada medida na ordem por MAC e na ordem do PROMETHEE II"></svg></div>
+  <div class="scroll"><table>
+    <thead><tr><th>Medida</th><th class="n">Por MAC</th><th class="n">PROMETHEE II</th><th class="n">Mudança</th><th class="n hide-sm">Fluxo líquido</th><th class="n hide-sm">Abatimento no arquétipo (tCO₂e/ano)</th></tr></thead>
+    <tbody id="mcTab"></tbody>
+  </table></div>
+  <p class="note">Critérios: custo-efetividade (MAC), abatimento, saúde pública, emprego e justiça climática, sinergia com adaptação, viabilidade institucional. O abatimento é a soma do potencial na escala base de todos os municípios do arquétipo. As notas dos quatro últimos critérios e os limiares de preferência não foram elicitados com especialistas. Entram só as medidas com indicador de estoque e potencial no arquétipo.</p>
+</div></div>
+
+<div class="band"><div class="wrap method">
+  <div><h2>Como é calculado</h2><p>Potencial = abatimento unitário da medida (fichas do relatório MACC Rio 2030) × estoque local × coeficiente calibrado no Rio. Escala base usa as quantidades da Tabela 2; teto usa as do Scale-Up (Tabela 4). O resultado não passa das emissões do subsetor no SEEG. Sistemas de alta capacidade (BRT, VLT, VLP) só entram acima de 500 mil habitantes; BRS, hubs de carga e bicicletas compartilhadas, acima de 100 mil. O MAC é o do Rio.</p></div>
+  <div><h2>O que falta</h2><p>Estoques são proxies (frota registrada, população urbana, resíduo per capita do Rio). Dez medidas não têm indicador nacional e só aparecem no Rio. Sem preços regionais nem efeitos de escala. Sobreposições entre medidas não são descontadas. Validação externa com dois controles, ainda fraca.</p></div>
+  <div><h2>Dados</h2><p>Censo 2022 e PIB 2021 (SIDRA/IBGE), SEEG 14 Municípios (2025), frota SENATRAN (out/2026), REGIC 2018. Arquétipos por K-means++ sobre PCA (k = 8, 19 variáveis). Resultados provisórios: não usar como estimativa oficial.</p></div>
+</div></div>
+<div class="tip" id="tip" hidden></div>
+
+<script>
+{
+const COR={1:'#2e6f8e',2:'#8a5a9e',3:'#5aa0c8',4:'#d9822b',5:'#3a9d7a',6:'#c0504d',7:'#b8a038',8:'#7a7f87'};
+const SET={'Transportes':'#2e6f8e','Energia estacionária':'#d9822b','Resíduos':'#8a5a9e','Saneamento':'#3a9d7a','Saneamento e habitação':'#c0504d','Soluções baseadas na natureza':'#6a9a3a'};
+const PRE=[[3304557,'Rio de Janeiro'],[3145208,'Nova Serrana'],[4322400,'Uruguaiana'],[5107925,'Sorriso'],[1500602,'Altamira'],[1501808,'Breves']];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(v,d=0)=>v.toLocaleString('pt-BR',{maximumFractionDigits:d,minimumFractionDigits:d});
+let MUN=[],BY=new Map(),EST=[],MOD=null,cur=null,rows=[],hl=null,ref='b',mc=null,mhl=null;
+
+/*CALC-INICIO — mesma conta de 03_modelagem/v2/macc_sintetica_v2.py e de 04_mcda_integrado_v2.py */
+// município: [0 código,1 nome,2 UF,3 arquétipo,4 lat,5 lon,6 população,7 pop. urbana,8 ônibus,9 automóveis,10 caminhões,11 pop. com coleta,12 pop. em esgoto precário,13-16 tetos SEEG: passageiros, carga, disposição final, efluentes]
+function calc(m,M){
+  const rio=m[0]===M.rio,est={pop:m[6],urb:m[7],oni:m[8],aut:m[9],cam:m[10],rsu:m[11]*M.rsuPerCapitaRio,pre:m[12]},teto={pas:m[13],car:m[14],dis:m[15],efl:m[16]};
+  const out=M.medidas.map(d=>{
+    let e=d.el[m[3]-1],qb=null,qt=null;if(d.popMin&&m[6]<d.popMin)e='N';     // porte mínimo (provisório)
+    if(d.ind!=='pend'){qb=est[d.ind]*d.coefBase;qt=est[d.ind]*d.coefTeto}
+    if(rio&&d.fixaRioBase!=null){qb=d.fixaRioBase;qt=d.fixaRioTeto}
+    const T=d.teto?teto[d.teto]:null,bruto=q=>e==='N'?0:(q==null?null:d.abat*q),cap=v=>(v!=null&&T!=null&&v>T)?T:v;
+    const bb=bruto(qb),bt=bruto(qt);
+    return {id:d.id,nome:d.nome,setor:d.setor,e,comp:d.comp,mac:d.mac,tk:d.teto,T,bb,bt,b:cap(bb),t:cap(bt),cb:false,ct:false};
+  });
+  // teto 2 na base: redução proporcional se a soma do subsetor passar das emissões do SEEG
+  const sb={};out.forEach(r=>{if(r.tk&&r.b!=null)sb[r.tk]=(sb[r.tk]||0)+r.b});
+  out.forEach(r=>{if(r.b==null)return;if(r.tk&&r.T!=null&&sb[r.tk]>r.T)r.b=r.b*r.T/sb[r.tk];r.cb=r.bb>0&&r.b<r.bb-1e-9});
+  // teto do Scale-Up: parte da base e distribui a folga do subsetor em proporção ao acréscimo de cada medida (teto nunca abaixo da base)
+  const s2={},sx={};out.forEach(r=>{if(r.t==null)return;r.x=Math.max(r.t-r.b,0);if(r.tk){s2[r.tk]=(s2[r.tk]||0)+r.b;sx[r.tk]=(sx[r.tk]||0)+r.x}});
+  out.forEach(r=>{if(r.t==null)return;let f=1;if(r.tk&&r.T!=null&&sx[r.tk]>0)f=Math.min(1,Math.max(r.T-s2[r.tk],0)/sx[r.tk]);r.t=r.b+r.x*f;r.ct=r.bt>0&&r.t<r.bt-1e-9});
+  if(rio&&M.esgotoRioTabela)out.tab20=M.esgotoRioTabela;
+  return out;
+}
+function percentil(a,p){const s=[...a].sort((x,y)=>x-y),h=(s.length-1)*p,lo=Math.floor(h),hi=Math.ceil(h);return s[lo]+(s[hi]-s[lo])*(h-lo)}
+function posicoes(v,maior){const o=v.map((x,i)=>i).sort((i,j)=>(maior?v[j]-v[i]:v[i]-v[j])||i-j),p=[];o.forEach((i,k)=>p[i]=k+1);return p}
+function promethee2(X,w,sent,F){
+  const m=X.length,k=w.length,sw=w.reduce((a,b)=>a+b,0),pos=new Array(m).fill(0),neg=new Array(m).fill(0);
+  const P=(d,f)=>f.tipo==='v'?Math.min(1,Math.max(0,d/f.p)):Math.min(1,Math.max(0,(d-f.q)/(f.p-f.q)));
+  for(let a=0;a<m;a++)for(let b=0;b<m;b++){if(a===b)continue;let pi=0;
+    for(let j=0;j<k;j++){const s=sent[j]==='min'?-1:1;pi+=w[j]/sw*P(s*(X[a][j]-X[b][j]),F[j])}
+    pos[a]+=pi/(m-1);neg[b]+=pi/(m-1)}
+  const fl=pos.map((v,i)=>v-neg[i]);return {fluxo:fl,posicao:posicoes(fl,true)};
+}
+function mcdaArq(a,M){
+  const g=M.mcda.arquetipos['A'+a];if(!g)return null;
+  const X=g.ids.map((id,i)=>[M.mcda.mac[id],g.c2[i],...M.mcda.notas[id]]);
+  const lim=j=>{const c=X.map(r=>r[j]),p=percentil(c,.9)-percentil(c,.1);return {tipo:'linear',q:.05*p,p}};
+  const F=[lim(0),lim(1),{tipo:'v',p:4},{tipo:'v',p:4},{tipo:'v',p:4},{tipo:'v',p:4}];
+  const r=promethee2(X,M.mcda.pesos_iguais,M.mcda.sentidos,F),pm=posicoes(X.map(x=>x[0]),false);
+  return g.ids.map((id,i)=>({id,mac:X[i][0],c2:X[i][1],pm:pm[i],pp:r.posicao[i],fl:r.fluxo[i]}));
+}
+/*CALC-FIM*/
+
+const val=r=>ref==='b'?r.b:r.t;
+function select(code,push){
+  const m=BY.get(+code);if(!m)return;cur=m;rows=calc(m,MOD);mc=mcdaArq(m[3],MOD);
+  if(push!==false){try{history.replaceState(null,'','#'+m[0])}catch(e){}}
+  $('busca').value=m[1]+' — '+m[2];
+  $('nome').textContent=m[1]+' ('+m[2]+')';
+  $('arq').innerHTML='Arquétipo <b>A'+m[3]+'</b> · '+esc(MOD.arquetipos[m[3]]);
+  document.querySelectorAll('#presets button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.c===m[0]));
+  const x=$('excecao');
+  if(rows.tab20){const r=rows.find(r=>r.id===20);x.hidden=false;x.textContent='Esgotamento no Rio de Janeiro: o modelo usa o estoque do Censo 2022 (população em fossa rudimentar, vala, rio ou mar), que dá '+fmt(r.b)+' tCO₂e/ano na base e '+fmt(r.t)+' no teto. A Tabela 2 do relatório traz '+fmt(rows.tab20.b)+' e '+fmt(rows.tab20.t)+', com 1,5 milhão de habitantes atendidos, quantidade sem lastro no Censo.'}else x.hidden=true;
+  render();drawMap();mcda();
+}
+function render(){
+  const m=cur;if(!m)return;
+  document.querySelectorAll('#ref button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===ref));
+  $('refNota').textContent=ref==='b'?'Quantidades da escala base do Rio (Tabela 2)':'Teto do Scale-Up do Rio (Tabela 4), sem descontar sobreposições';
+  $('thB').classList.toggle('hide-sm',ref!=='b');$('thT').classList.toggle('hide-sm',ref!=='t');
+  const ok=rows.filter(r=>val(r)>0),tot=ok.reduce((s,r)=>s+val(r),0),cost=ok.reduce((s,r)=>s+val(r)*r.mac,0),mun=ok.filter(r=>r.comp==='Municipal').reduce((s,r)=>s+val(r),0);
+  $('kpis').innerHTML=[['Potencial sintético — '+(ref==='b'?'escala base':'teto'),fmt(tot),'tCO₂e/ano'],['MAC médio ponderado','R$ '+fmt(tot?cost/tot:0),'por tCO₂e'],['Competência exclusivamente municipal',fmt(tot?mun/tot*100:0)+'%','do potencial'],['População (Censo 2022)',fmt(m[6]),ok.length+' de 22 medidas com potencial']]
+    .map(k=>'<div class="kpi"><span>'+esc(k[0])+'</span><strong>'+k[1]+'</strong><small>'+esc(k[2])+'</small></div>').join('');
+  table();drawCurve();
+}
+function table(){
+  const s=[...rows].sort((a,b)=>(val(b)>0)-(val(a)>0)||a.mac-b.mac);
+  const cel=(v,c,k)=>'<td class="n'+(ref!==k?' hide-sm':'')+'">'+(v===null?'sem indicador':fmt(v)+(c?' <span class="cut">teto SEEG</span>':''))+'</td>';
+  $('tab').innerHTML=s.map(r=>'<tr data-id="'+r.id+'" class="'+(val(r)>0?'':'zero')+(hl===r.id?' hl':'')+'"><td><span class="sw" style="background:'+SET[r.setor]+'"></span>'+esc(r.nome)+'</td><td><span class="el '+r.e+'">'+r.e+'</span></td>'+cel(r.b,r.cb,'b')+cel(r.t,r.ct,'t')+'<td class="n">'+(val(r)>0?fmt(r.mac):'—')+'</td><td class="hide-sm">'+esc(r.comp)+'</td></tr>').join('');
+}
+function drawCurve(){
+  const box=$('curva'),svg=box.querySelector('svg'),W=box.clientWidth,H=box.clientHeight;if(!cur||!W)return;
+  const d=rows.filter(r=>val(r)>0).sort((a,b)=>a.mac-b.mac),tot=d.reduce((s,r)=>s+val(r),0)||1;
+  const L=W<520?44:58,R=10,T=26,B=36,lim=Math.min(4000,Math.max(...d.map(r=>Math.abs(r.mac)),500)*1.08);
+  const x=v=>L+v/tot*(W-L-R),y=v=>T+(lim-Math.max(-lim,Math.min(lim,v)))/(2*lim)*(H-T-B);
+  let g='',acc=0,lastP=-1e9,lastN=-1e9;
+  const step=lim>2000?1000:lim>800?500:200;
+  for(let t=-Math.floor(lim/step)*step;t<=lim;t+=step){g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(t)+'" y2="'+y(t)+'" stroke="var(--rule)"/><text x="'+(L-6)+'" y="'+(y(t)+4)+'" text-anchor="end">'+fmt(t)+'</text>'}
+  d.forEach(r=>{const p=val(r),x0=x(acc),w=Math.max(1,x(acc+p)-x0),y0=y(Math.max(0,r.mac)),y1=y(Math.min(0,r.mac));
+    g+='<rect data-id="'+r.id+'" x="'+x0+'" y="'+y0+'" width="'+w+'" height="'+Math.max(1,y1-y0)+'" fill="'+SET[r.setor]+'" stroke="var(--bg)" stroke-width="'+(w>3?1:0)+'" opacity="'+(hl&&hl!==r.id?.35:1)+'"/>';
+    if(r.mac>lim&&x0-lastP>46){g+='<text x="'+(x0-4)+'" y="'+(y0+12)+'" text-anchor="end" style="fill:var(--ink)">'+fmt(r.mac)+'</text>';lastP=x0}
+    if(r.mac<-lim&&x0-lastN>46){g+='<text x="'+(x0+w+4)+'" y="'+(y1-4)+'" text-anchor="start" style="fill:var(--ink)">'+fmt(r.mac)+'</text>';lastN=x0}
+    acc+=p});
+  g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(0)+'" y2="'+y(0)+'" stroke="var(--ink)"/>';
+  const nt=W<520?3:5;for(let i=0;i<=nt;i++){const v=tot*i/nt;g+='<text x="'+x(v)+'" y="'+(H-B+18)+'" text-anchor="'+(i===0?'start':i===nt?'end':'middle')+'">'+fmt(v)+'</text>'}
+  g+='<text x="'+(W-R)+'" y="'+(H-4)+'" text-anchor="end">abatimento acumulado (tCO₂e/ano)</text><text x="'+L+'" y="14">R$/tCO₂e</text>';
+  svg.innerHTML=g;
+}
+function mcda(){
+  if(!cur)return;const nomes=new Map(MOD.medidas.map(d=>[d.id,d]));
+  $('mcLede').textContent='Ordem das '+(mc?mc.length:0)+' medidas do arquétipo A'+cur[3]+' ('+MOD.arquetipos[cur[3]]+'): só pelo custo marginal (MAC) e pelo PROMETHEE II com seis critérios e pesos iguais.';
+  if(!mc){$('mcTab').innerHTML='';$('slope').querySelector('svg').innerHTML='';return}
+  const s=[...mc].sort((a,b)=>a.pp-b.pp),dl=r=>{const d=r.pm-r.pp;return d>0?'▲ '+d:d<0?'▼ '+(-d):'='};
+  $('mcTab').innerHTML=s.map(r=>'<tr data-id="'+r.id+'" class="'+(mhl===r.id?'hl':'')+'"><td><span class="sw" style="background:'+SET[nomes.get(r.id).setor]+'"></span>'+esc(nomes.get(r.id).nome)+'</td><td class="n">'+r.pm+'º</td><td class="n">'+r.pp+'º</td><td class="n d">'+dl(r)+'</td><td class="n hide-sm">'+fmt(r.fl,3)+'</td><td class="n hide-sm">'+fmt(r.c2)+'</td></tr>').join('');
+  drawSlope();
+}
+function drawSlope(){
+  const box=$('slope'),svg=box.querySelector('svg'),W=box.clientWidth;if(!mc||!W)return;
+  const nomes=new Map(MOD.medidas.map(d=>[d.id,d])),n=mc.length,rh=30,T=34,H=T+n*rh+6,largo=W>=720,LW=largo?Math.min(360,W*.36):30,RW=largo?Math.min(360,W*.36):Math.max(150,W*.55),x0=LW+8,x1=W-RW-8,y=p=>T+(p-.5)*rh;
+  const corta=(t,w)=>{const c=Math.max(8,Math.floor(w/7));return t.length>c?t.slice(0,c-1)+'…':t};
+  let g='<text x="'+x0+'" y="14" text-anchor="'+(largo?'end':'middle')+'" class="k">'+(largo?'Ordem por MAC':'MAC')+'</text><text x="'+x1+'" y="14" text-anchor="start" class="k">PROMETHEE II, pesos iguais</text>';
+  mc.forEach(r=>{const d=r.pm-r.pp,on=mhl===r.id,cor=on?'var(--red)':d>0?'var(--slate)':d<0?'var(--mute)':'var(--ink)',nm=nomes.get(r.id).nome,op=mhl&&!on?.3:1;
+    g+='<g data-id="'+r.id+'" opacity="'+op+'"><line x1="'+x0+'" y1="'+y(r.pm)+'" x2="'+x1+'" y2="'+y(r.pp)+'" stroke="'+cor+'" stroke-width="'+(on?3:d>0?2.2:1.4)+'"/><line x1="'+x0+'" y1="'+y(r.pm)+'" x2="'+x1+'" y2="'+y(r.pp)+'" stroke="transparent" stroke-width="14"/>'
+      +'<circle cx="'+x0+'" cy="'+y(r.pm)+'" r="4" fill="'+cor+'"/><circle cx="'+x1+'" cy="'+y(r.pp)+'" r="4" fill="'+cor+'"/>'
+      +'<text x="'+(x0-10)+'" y="'+(y(r.pm)+4)+'" text-anchor="end" style="fill:var(--ink)">'+(largo?esc(corta(nm,LW-40))+' · ':'')+r.pm+'º</text>'
+      +'<text x="'+(x1+10)+'" y="'+(y(r.pp)+4)+'" text-anchor="start" style="fill:var(--ink)">'+r.pp+'º · '+esc(corta(nm,RW-44))+'</text></g>'});
+  svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.setAttribute('height',H);svg.innerHTML=g;
+}
+function mhover(id){if(mhl===id)return;mhl=id;drawSlope();document.querySelectorAll('#mcTab tr').forEach(tr=>tr.classList.toggle('hl',+tr.dataset.id===id))}
+let proj=null;
+function drawMap(){
+  const c=$('mapa'),W=c.clientWidth,H=c.clientHeight;if(!W||!MUN.length)return;
+  const dpr=window.devicePixelRatio||1;c.width=W*dpr;c.height=H*dpr;const x=c.getContext('2d');x.setTransform(dpr,0,0,dpr,0,0);
+  const lo0=-74.2,lo1=-28.6,la0=-34,la1=5.6,k=Math.cos(15*Math.PI/180),sx=(W-8)/((lo1-lo0)*k),sy=(H-8)/(la1-la0),s=Math.min(sx,sy),ox=(W-(lo1-lo0)*k*s)/2,oy=(H-(la1-la0)*s)/2;
+  proj=(lo,la)=>[ox+(lo-lo0)*k*s,oy+(la1-la)*s];
+  x.fillStyle=getComputedStyle($('kpis').firstChild||document.body).backgroundColor;x.strokeStyle=getComputedStyle(document.querySelector('.kpis')).backgroundColor;x.lineWidth=.8;
+  EST.forEach(p=>{x.beginPath();p.forEach((q,i)=>{const [a,b]=proj(q[0],q[1]);i?x.lineTo(a,b):x.moveTo(a,b)});x.closePath();x.fill();x.stroke()});
+  const r=W<500?1.3:1.6;
+  MUN.forEach(m=>{const [a,b]=proj(m[5],m[4]);x.fillStyle=COR[m[3]];x.globalAlpha=cur&&m[3]===cur[3]?1:.45;x.fillRect(a-r,b-r,2*r,2*r)});
+  x.globalAlpha=1;
+  if(cur){const [a,b]=proj(cur[5],cur[4]);x.strokeStyle='#e3120b';x.lineWidth=2.5;x.beginPath();x.arc(a,b,8,0,7);x.stroke();x.fillStyle='#e3120b';x.beginPath();x.arc(a,b,3,0,7);x.fill()}
+}
+function tip(e,html){const t=$('tip');if(!html){t.hidden=true;return}t.innerHTML=html;t.hidden=false;const X=Math.min(e.pageX+14,document.documentElement.clientWidth-t.offsetWidth-8);t.style.left=X+'px';t.style.top=(e.pageY+14)+'px'}
+function hover(id){if(hl===id)return;hl=id;drawCurve();document.querySelectorAll('#tab tr').forEach(tr=>tr.classList.toggle('hl',+tr.dataset.id===id))}
+function nearest(e){const c=$('mapa'),b=c.getBoundingClientRect(),px=e.clientX-b.left,py=e.clientY-b.top;let best=null,bd=144;
+  MUN.forEach(m=>{const [a,q]=proj(m[5],m[4]),d=(a-px)**2+(q-py)**2;if(d<bd){bd=d;best=m}});return best}
+
+$('legSetor').innerHTML=Object.entries(SET).map(([k,v])=>'<span><i style="background:'+v+'"></i>'+esc(k)+'</span>').join('');
+$('presets').innerHTML=PRE.map(p=>'<button type="button" data-c="'+p[0]+'" aria-pressed="false">'+esc(p[1])+'</button>').join('');
+$('presets').addEventListener('click',e=>{const b=e.target.closest('button');if(b)select(b.dataset.c)});
+$('ref').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.r!==ref){ref=b.dataset.r;render()}});
+$('busca').addEventListener('change',e=>{const v=e.target.value.trim().toLowerCase();const m=MUN.find(m=>(m[1]+' — '+m[2]).toLowerCase()===v)||MUN.find(m=>m[1].toLowerCase()===v.split(' — ')[0]);if(m)select(m[0])});
+$('busca').addEventListener('focus',e=>e.target.select());
+const sv=$('curva').querySelector('svg');
+sv.addEventListener('mousemove',e=>{const id=+(e.target.dataset&&e.target.dataset.id);const r=rows.find(r=>r.id===id);if(!r){hover(null);tip(e);return}hover(id);tip(e,'<b>'+esc(r.nome)+'</b><br>'+fmt(val(r))+' tCO₂e/ano · R$ '+fmt(r.mac)+'/tCO₂e')});
+sv.addEventListener('mouseleave',e=>{hover(null);tip(e)});
+$('tab').addEventListener('mouseover',e=>{const tr=e.target.closest('tr');if(tr)hover(+tr.dataset.id)});
+$('tab').addEventListener('mouseleave',()=>hover(null));
+const sl=$('slope').querySelector('svg');
+sl.addEventListener('mousemove',e=>{const g=e.target.closest('g[data-id]');mhover(g?+g.dataset.id:null)});
+sl.addEventListener('mouseleave',()=>mhover(null));
+$('mcTab').addEventListener('mouseover',e=>{const tr=e.target.closest('tr');if(tr)mhover(+tr.dataset.id)});
+$('mcTab').addEventListener('mouseleave',()=>mhover(null));
+const mp=$('mapa');
+mp.addEventListener('mousemove',e=>{const m=nearest(e);tip(e,m?esc(m[1])+' ('+esc(m[2])+') · A'+m[3]:'')});
+mp.addEventListener('mouseleave',e=>tip(e));
+mp.addEventListener('click',e=>{const m=nearest(e);if(m){select(m[0]);tip(e)}});
+const roC=new ResizeObserver(drawCurve);roC.observe($('curva'));
+const roM=new ResizeObserver(drawMap);roM.observe(mp.parentElement);
+const roS=new ResizeObserver(drawSlope);roS.observe($('slope'));
+window.addEventListener('hashchange',()=>{const c=+location.hash.slice(1);if(BY.has(c)&&(!cur||cur[0]!==c))select(c,false)});
+Promise.all([fetch('municipios.json').then(r=>r.json()),fetch('estados.json').then(r=>r.json()),fetch('modelo.json').then(r=>r.json())]).then(([m,e,mod])=>{
+  MUN=m;EST=e;MOD=mod;m.forEach(x=>BY.set(x[0],x));
+  $('legArq').innerHTML=Object.entries(MOD.arquetipos).map(([k,v])=>'<span><i style="background:'+COR[k]+'"></i>A'+esc(k)+' '+esc(v)+'</span>').join('');
+  $('lista').innerHTML=m.map(x=>'<option value="'+esc(x[1]+' — '+x[2])+'">').join('');
+  const h=+location.hash.slice(1);select(BY.has(h)?h:MOD.rio,false);
+}).catch(()=>{$('nome').textContent='Não foi possível carregar os dados dos municípios.'});
+}
+</script>
