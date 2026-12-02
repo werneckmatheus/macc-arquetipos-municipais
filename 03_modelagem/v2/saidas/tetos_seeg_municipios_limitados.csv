@@ -1,0 +1,9 @@
+﻿referencia,subsetor_seeg,municipios_com_teto_valido,municipios_com_teto_estimado,limitados_por_medida,limitados_pela_soma_do_subsetor,limitados_total,corte_Mt,potencial_sem_teto_valido_Mt
+base,SEEG 14 — Resíduos/disposição final,5570,27,6,6,6,0.031099380705777557,0.0
+base,SEEG 14 — Resíduos/efluentes líquidos domésticos,5570,0,5,0,5,0.00018832909143995494,0.0
+base,SEEG 14 — Energia/Transportes/carga,5570,45,0,0,0,0.0,0.0
+base,SEEG 14 — Energia/Transportes/passageiros,5570,45,8,11,11,0.006624037227386609,0.0
+teto,SEEG 14 — Resíduos/disposição final,5570,27,1404,1480,1737,2.7274609036715476,0.0
+teto,SEEG 14 — Resíduos/efluentes líquidos domésticos,5570,0,1104,0,1104,0.24292240052672567,0.0
+teto,SEEG 14 — Energia/Transportes/carga,5570,45,0,0,0,0.0,0.0
+teto,SEEG 14 — Energia/Transportes/passageiros,5570,45,103,235,235,0.1379662771472186,0.0

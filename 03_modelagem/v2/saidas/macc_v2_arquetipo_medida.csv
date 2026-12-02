@@ -1,0 +1,177 @@
+﻿arquetipo,id_medida,medida,setor,potencial_base_t,potencial_teto_t,municipios_com_potencial,mac_r_tco2e,status
+A1,1,Expansão da frota BRT (ônibus Euro VI),Transportes,22248.0,22248.0,1,-4356.0,provisório
+A1,2,Eletrificação do BRT,Transportes,13833.999999959999,66186.19607824,1,-418.0,provisório
+A1,3,Ampliação do BRS (faixas exclusivas),Transportes,321775.10101387405,555759.3528686839,284,-709.0,provisório
+A1,4,Eletrificação do SPPO (ônibus municipais),Transportes,1914661.6851654216,7586429.243153232,614,776.0,provisório
+A1,5,Eletrificação do ônibus escolar,Transportes,2428.99999992,12144.9999996,1,1545.0,provisório
+A1,6,Eletrificação de táxis,Transportes,1308851.9203575812,9018560.593630077,614,-800.0,provisório
+A1,7,Eletropostos públicos (Eletroposto Carioca),Transportes,172090.07527498028,1542062.8261164217,614,-2949.0,provisório
+A1,8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),Transportes,295839.6222879306,2218797.167159479,284,-2450.0,provisório
+A1,9,Extensão do VLT,Transportes,7224.999999973999,7224.999999973999,1,22252.0,provisório
+A1,10,VLP elétrico guiado,Transportes,2082.9999999018,2082.9999999018,1,28393.0,provisório
+A1,11,Ciclovias (CicloRIO),Transportes,61319.880731627265,61319.880731627265,614,-3706.0,provisório
+A1,12,Bicicletas compartilhadas (BikeRIO),Transportes,12875.270396387807,12875.270396387807,284,7143.0,provisório
+A1,13,Geração fotovoltaica distribuída (Solário Carioca),Energia estacionária,561416.5532645378,2245666.2130581513,614,-8145.0,provisório
+A1,14,Iluminação pública LED,Energia estacionária,52124.90452756555,64153.728649311444,614,-2518.0,provisório
+A1,15,Backup a gás natural em data centers,Energia estacionária,4938.0,4938.0,1,63659.0,provisório
+A1,16,Shore power (energia em terra para navios),Energia estacionária,9947.00000028,14328.41666707,1,66.0,provisório
+A1,17,Compressão portátil de purgas de gás (Purga Zero),Energia estacionária,41365.0,137863.67117,1,-64.58,provisório
+A1,18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),Resíduos,12203484.937429354,35063353.79362102,614,237.0,provisório
+A1,19,Biometanização de resíduos de grandes geradores,Resíduos,199361.51508760438,2497168.202081575,614,649.0,provisório
+A1,20,Universalização do esgotamento sanitário,Saneamento,1304637.1175059008,1879987.304874473,614,293.0,provisório
+A1,21,Urbanização de assentamentos precários (Morar Carioca),Saneamento e habitação,22514.0,233708.8284,1,4664.0,provisório
+A1,22,Reflorestamento de Mata Atlântica (Refloresta Rio),Soluções baseadas na natureza,12402.999996,82686.66664,1,388.0,provisório
+A2,1,Expansão da frota BRT (ônibus Euro VI),Transportes,0.0,0.0,0,-4356.0,provisório
+A2,2,Eletrificação do BRT,Transportes,0.0,0.0,0,-418.0,provisório
+A2,3,Ampliação do BRS (faixas exclusivas),Transportes,10583.904268943435,18288.98657673426,18,-709.0,provisório
+A2,4,Eletrificação do SPPO (ônibus municipais),Transportes,389674.3311099253,1542493.5149243232,689,776.0,provisório
+A2,5,Eletrificação do ônibus escolar,Transportes,0.0,0.0,0,1545.0,provisório
+A2,6,Eletrificação de táxis,Transportes,164312.58559414596,1133297.8047178627,689,-800.0,provisório
+A2,7,Eletropostos públicos (Eletroposto Carioca),Transportes,23423.934984707284,209983.3663606398,689,-2949.0,provisório
+A2,8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),Transportes,11406.386659498483,85547.89994623861,18,-2450.0,provisório
+A2,9,Extensão do VLT,Transportes,0.0,0.0,0,22252.0,provisório
+A2,10,VLP elétrico guiado,Transportes,0.0,0.0,0,28393.0,provisório
+A2,11,Ciclovias (CicloRIO),Transportes,7698.065758719017,7698.065758719017,689,-3706.0,provisório
+A2,12,Bicicletas compartilhadas (BikeRIO),Transportes,315.23625029191123,315.23625029191123,18,7143.0,provisório
+A2,13,Geração fotovoltaica distribuída (Solário Carioca),Energia estacionária,79398.34853467126,317593.394138685,689,-8145.0,provisório
+A2,14,Iluminação pública LED,Energia estacionária,6543.733254738538,8053.825544293584,689,-2518.0,provisório
+A2,15,Backup a gás natural em data centers,Energia estacionária,0.0,0.0,0,63659.0,provisório
+A2,16,Shore power (energia em terra para navios),Energia estacionária,0.0,0.0,0,66.0,provisório
+A2,17,Compressão portátil de purgas de gás (Purga Zero),Energia estacionária,0.0,0.0,0,-64.58,provisório
+A2,18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),Resíduos,1652298.0751939164,4464768.784673049,689,237.0,provisório
+A2,19,Biometanização de resíduos de grandes geradores,Resíduos,26942.93793208422,327683.18180331594,689,649.0,provisório
+A2,20,Universalização do esgotamento sanitário,Saneamento,406798.4615051101,582550.9255123066,687,293.0,provisório
+A2,21,Urbanização de assentamentos precários (Morar Carioca),Saneamento e habitação,0.0,0.0,0,4664.0,provisório
+A2,22,Reflorestamento de Mata Atlântica (Refloresta Rio),Soluções baseadas na natureza,0.0,0.0,0,388.0,provisório
+A3,1,Expansão da frota BRT (ônibus Euro VI),Transportes,0.0,0.0,0,-4356.0,provisório
+A3,2,Eletrificação do BRT,Transportes,0.0,0.0,0,-418.0,provisório
+A3,3,Ampliação do BRS (faixas exclusivas),Transportes,0.0,0.0,0,-709.0,provisório
+A3,4,Eletrificação do SPPO (ônibus municipais),Transportes,164921.98573802513,616257.8766287202,694,776.0,provisório
+A3,5,Eletrificação do ônibus escolar,Transportes,0.0,0.0,0,1545.0,provisório
+A3,6,Eletrificação de táxis,Transportes,55377.86672571555,370653.0786805846,694,-800.0,provisório
+A3,7,Eletropostos públicos (Eletroposto Carioca),Transportes,8152.2139160362185,70956.06722206961,694,-2949.0,provisório
+A3,8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),Transportes,0.0,0.0,0,-2450.0,provisório
+A3,9,Extensão do VLT,Transportes,0.0,0.0,0,22252.0,provisório
+A3,10,VLP elétrico guiado,Transportes,0.0,0.0,0,28393.0,provisório
+A3,11,Ciclovias (CicloRIO),Transportes,2594.5221582449167,2594.5221582449167,694,-3706.0,provisório
+A3,12,Bicicletas compartilhadas (BikeRIO),Transportes,0.0,0.0,0,7143.0,provisório
+A3,13,Geração fotovoltaica distribuída (Solário Carioca),Energia estacionária,28095.417077003596,112381.66830801438,694,-8145.0,provisório
+A3,14,Iluminação pública LED,Energia estacionária,2206.67010170091,2715.901663631889,694,-2518.0,provisório
+A3,15,Backup a gás natural em data centers,Energia estacionária,0.0,0.0,0,63659.0,provisório
+A3,16,Shore power (energia em terra para navios),Energia estacionária,0.0,0.0,0,66.0,provisório
+A3,17,Compressão portátil de purgas de gás (Purga Zero),Energia estacionária,0.0,0.0,0,-64.58,provisório
+A3,18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),Resíduos,578364.5493629231,1681268.2495033955,694,237.0,provisório
+A3,19,Biometanização de resíduos de grandes geradores,Resíduos,9429.433254827805,119249.369257969,694,649.0,provisório
+A3,20,Universalização do esgotamento sanitário,Saneamento,114315.24133606037,163846.73518085355,692,293.0,provisório
+A3,21,Urbanização de assentamentos precários (Morar Carioca),Saneamento e habitação,0.0,0.0,0,4664.0,provisório
+A3,22,Reflorestamento de Mata Atlântica (Refloresta Rio),Soluções baseadas na natureza,0.0,0.0,0,388.0,provisório
+A4,1,Expansão da frota BRT (ônibus Euro VI),Transportes,0.0,0.0,0,-4356.0,provisório
+A4,2,Eletrificação do BRT,Transportes,0.0,0.0,0,-418.0,provisório
+A4,3,Ampliação do BRS (faixas exclusivas),Transportes,0.0,0.0,0,-709.0,provisório
+A4,4,Eletrificação do SPPO (ônibus municipais),Transportes,117315.73929041348,452528.0990975378,733,776.0,provisório
+A4,5,Eletrificação do ônibus escolar,Transportes,0.0,0.0,0,1545.0,provisório
+A4,6,Eletrificação de táxis,Transportes,27696.585675561553,189631.16005130037,733,-800.0,provisório
+A4,7,Eletropostos públicos (Eletroposto Carioca),Transportes,6385.286257280476,56912.167759083786,733,-2949.0,provisório
+A4,8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),Transportes,0.0,0.0,0,-2450.0,provisório
+A4,9,Extensão do VLT,Transportes,0.0,0.0,0,22252.0,provisório
+A4,10,VLP elétrico guiado,Transportes,0.0,0.0,0,28393.0,provisório
+A4,11,Ciclovias (CicloRIO),Transportes,1297.5885995069154,1297.5885995069154,733,-3706.0,provisório
+A4,12,Bicicletas compartilhadas (BikeRIO),Transportes,0.0,0.0,0,7143.0,provisório
+A4,13,Geração fotovoltaica distribuída (Solário Carioca),Energia estacionária,20068.524744514616,80274.09897805846,733,-8145.0,provisório
+A4,14,Iluminação pública LED,Energia estacionária,1103.1356290970575,1357.705389657917,733,-2518.0,provisório
+A4,15,Backup a gás natural em data centers,Energia estacionária,0.0,0.0,0,63659.0,provisório
+A4,16,Shore power (energia em terra para navios),Energia estacionária,0.0,0.0,0,66.0,provisório
+A4,17,Compressão portátil de purgas de gás (Purga Zero),Energia estacionária,0.0,0.0,0,-64.58,provisório
+A4,18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),Resíduos,356473.33708390617,924487.1023085692,733,237.0,provisório
+A4,19,Biometanização de resíduos de grandes geradores,Resíduos,5812.522162805477,69518.2311554708,733,649.0,provisório
+A4,20,Universalização do esgotamento sanitário,Saneamento,225865.17884880168,309745.9562425807,733,293.0,provisório
+A4,21,Urbanização de assentamentos precários (Morar Carioca),Saneamento e habitação,0.0,0.0,0,4664.0,provisório
+A4,22,Reflorestamento de Mata Atlântica (Refloresta Rio),Soluções baseadas na natureza,0.0,0.0,0,388.0,provisório
+A5,1,Expansão da frota BRT (ônibus Euro VI),Transportes,0.0,0.0,0,-4356.0,provisório
+A5,2,Eletrificação do BRT,Transportes,0.0,0.0,0,-418.0,provisório
+A5,3,Ampliação do BRS (faixas exclusivas),Transportes,2102.942636072572,3633.8848751334044,8,-709.0,provisório
+A5,4,Eletrificação do SPPO (ônibus municipais),Transportes,284809.5209738305,1121350.3752275489,1263,776.0,provisório
+A5,5,Eletrificação do ônibus escolar,Transportes,0.0,0.0,0,1545.0,provisório
+A5,6,Eletrificação de táxis,Transportes,177499.4191703174,1217913.1135824025,1263,-800.0,provisório
+A5,7,Eletropostos públicos (Eletroposto Carioca),Transportes,11369.791188668754,101533.70320302306,1263,-2949.0,provisório
+A5,8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),Transportes,0.0,0.0,0,-2450.0,provisório
+A5,9,Extensão do VLT,Transportes,0.0,0.0,0,22252.0,provisório
+A5,10,VLP elétrico guiado,Transportes,0.0,0.0,0,28393.0,provisório
+A5,11,Ciclovias (CicloRIO),Transportes,8315.870607030456,8315.870607030456,1263,-3706.0,provisório
+A5,12,Bicicletas compartilhadas (BikeRIO),Transportes,0.0,0.0,0,7143.0,provisório
+A5,13,Geração fotovoltaica distribuída (Solário Carioca),Energia estacionária,106151.33497211357,424605.3398884543,1263,-8145.0,provisório
+A5,14,Iluminação pública LED,Energia estacionária,7069.273335016532,8700.64410463573,1263,-2518.0,provisório
+A5,15,Backup a gás natural em data centers,Energia estacionária,0.0,0.0,0,63659.0,provisório
+A5,16,Shore power (energia em terra para navios),Energia estacionária,0.0,0.0,0,66.0,provisório
+A5,17,Compressão portátil de purgas de gás (Purga Zero),Energia estacionária,0.0,0.0,0,-64.58,provisório
+A5,18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),Resíduos,1870280.5287812257,5431628.658485675,1263,237.0,provisório
+A5,19,Biometanização de resíduos de grandes geradores,Resíduos,30495.54389962268,385340.6434419222,1263,649.0,provisório
+A5,20,Universalização do esgotamento sanitário,Saneamento,1207165.3302265615,1684575.9635566268,1263,293.0,provisório
+A5,21,Urbanização de assentamentos precários (Morar Carioca),Saneamento e habitação,0.0,0.0,0,4664.0,provisório
+A5,22,Reflorestamento de Mata Atlântica (Refloresta Rio),Soluções baseadas na natureza,0.0,0.0,0,388.0,provisório
+A6,1,Expansão da frota BRT (ônibus Euro VI),Transportes,0.0,0.0,0,-4356.0,provisório
+A6,2,Eletrificação do BRT,Transportes,0.0,0.0,0,-418.0,provisório
+A6,3,Ampliação do BRS (faixas exclusivas),Transportes,0.0,0.0,0,-709.0,provisório
+A6,4,Eletrificação do SPPO (ônibus municipais),Transportes,0.0,0.0,0,776.0,provisório
+A6,5,Eletrificação do ônibus escolar,Transportes,0.0,0.0,0,1545.0,provisório
+A6,6,Eletrificação de táxis,Transportes,0.0,0.0,0,-800.0,provisório
+A6,7,Eletropostos públicos (Eletroposto Carioca),Transportes,0.0,0.0,0,-2949.0,provisório
+A6,8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),Transportes,0.0,0.0,0,-2450.0,provisório
+A6,9,Extensão do VLT,Transportes,0.0,0.0,0,22252.0,provisório
+A6,10,VLP elétrico guiado,Transportes,0.0,0.0,0,28393.0,provisório
+A6,11,Ciclovias (CicloRIO),Transportes,3390.8828222924794,3390.8828222924794,942,-3706.0,provisório
+A6,12,Bicicletas compartilhadas (BikeRIO),Transportes,0.0,0.0,0,7143.0,provisório
+A6,13,Geração fotovoltaica distribuída (Solário Carioca),Energia estacionária,62896.839063142965,251587.35625257186,942,-8145.0,provisório
+A6,14,Iluminação pública LED,Energia estacionária,2882.416620308176,3547.5896865331397,942,-2518.0,provisório
+A6,15,Backup a gás natural em data centers,Energia estacionária,0.0,0.0,0,63659.0,provisório
+A6,16,Shore power (energia em terra para navios),Energia estacionária,0.0,0.0,0,66.0,provisório
+A6,17,Compressão portátil de purgas de gás (Purga Zero),Energia estacionária,0.0,0.0,0,-64.58,provisório
+A6,18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),Resíduos,761021.5919271739,2235702.530065625,942,237.0,provisório
+A6,19,Biometanização de resíduos de grandes geradores,Resíduos,0.0,0.0,0,649.0,provisório
+A6,20,Universalização do esgotamento sanitário,Saneamento,1060619.130619269,1402783.0215726888,942,293.0,provisório
+A6,21,Urbanização de assentamentos precários (Morar Carioca),Saneamento e habitação,0.0,0.0,0,4664.0,provisório
+A6,22,Reflorestamento de Mata Atlântica (Refloresta Rio),Soluções baseadas na natureza,0.0,0.0,0,388.0,provisório
+A7,1,Expansão da frota BRT (ônibus Euro VI),Transportes,0.0,0.0,0,-4356.0,provisório
+A7,2,Eletrificação do BRT,Transportes,0.0,0.0,0,-418.0,provisório
+A7,3,Ampliação do BRS (faixas exclusivas),Transportes,0.0,0.0,0,-709.0,provisório
+A7,4,Eletrificação do SPPO (ônibus municipais),Transportes,0.0,0.0,0,776.0,provisório
+A7,5,Eletrificação do ônibus escolar,Transportes,0.0,0.0,0,1545.0,provisório
+A7,6,Eletrificação de táxis,Transportes,0.0,0.0,0,-800.0,provisório
+A7,7,Eletropostos públicos (Eletroposto Carioca),Transportes,0.0,0.0,0,-2949.0,provisório
+A7,8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),Transportes,0.0,0.0,0,-2450.0,provisório
+A7,9,Extensão do VLT,Transportes,0.0,0.0,0,22252.0,provisório
+A7,10,VLP elétrico guiado,Transportes,0.0,0.0,0,28393.0,provisório
+A7,11,Ciclovias (CicloRIO),Transportes,0.0,0.0,0,-3706.0,provisório
+A7,12,Bicicletas compartilhadas (BikeRIO),Transportes,0.0,0.0,0,7143.0,provisório
+A7,13,Geração fotovoltaica distribuída (Solário Carioca),Energia estacionária,25587.122149474875,102348.4885978995,506,-8145.0,provisório
+A7,14,Iluminação pública LED,Energia estacionária,1639.174304604213,2017.4452979744158,506,-2518.0,provisório
+A7,15,Backup a gás natural em data centers,Energia estacionária,0.0,0.0,0,63659.0,provisório
+A7,16,Shore power (energia em terra para navios),Energia estacionária,0.0,0.0,0,66.0,provisório
+A7,17,Compressão portátil de purgas de gás (Purga Zero),Energia estacionária,0.0,0.0,0,-64.58,provisório
+A7,18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),Resíduos,399948.6376992687,1177631.8155269425,506,237.0,provisório
+A7,19,Biometanização de resíduos de grandes geradores,Resíduos,0.0,0.0,0,649.0,provisório
+A7,20,Universalização do esgotamento sanitário,Saneamento,385950.8606541135,516927.1594776507,506,293.0,provisório
+A7,21,Urbanização de assentamentos precários (Morar Carioca),Saneamento e habitação,0.0,0.0,0,4664.0,provisório
+A7,22,Reflorestamento de Mata Atlântica (Refloresta Rio),Soluções baseadas na natureza,0.0,0.0,0,388.0,provisório
+A8,1,Expansão da frota BRT (ônibus Euro VI),Transportes,0.0,0.0,0,-4356.0,provisório
+A8,2,Eletrificação do BRT,Transportes,0.0,0.0,0,-418.0,provisório
+A8,3,Ampliação do BRS (faixas exclusivas),Transportes,0.0,0.0,0,-709.0,provisório
+A8,4,Eletrificação do SPPO (ônibus municipais),Transportes,56585.89156883671,222414.52816289273,129,776.0,provisório
+A8,5,Eletrificação do ônibus escolar,Transportes,0.0,0.0,0,1545.0,provisório
+A8,6,Eletrificação de táxis,Transportes,19898.371885763176,136505.71053069938,129,-800.0,provisório
+A8,7,Eletropostos públicos (Eletroposto Carioca),Transportes,2226.1179795888033,19885.885144321503,129,-2949.0,provisório
+A8,8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),Transportes,0.0,0.0,0,-2450.0,provisório
+A8,9,Extensão do VLT,Transportes,0.0,0.0,0,22252.0,provisório
+A8,10,VLP elétrico guiado,Transportes,0.0,0.0,0,28393.0,provisório
+A8,11,Ciclovias (CicloRIO),Transportes,932.2412809351351,932.2412809351351,129,-3706.0,provisório
+A8,12,Bicicletas compartilhadas (BikeRIO),Transportes,0.0,0.0,0,7143.0,provisório
+A8,13,Geração fotovoltaica distribuída (Solário Carioca),Energia estacionária,10157.593434116132,40630.37373646453,129,-8145.0,provisório
+A8,14,Iluminação pública LED,Energia estacionária,792.4507873404307,975.3240459574531,129,-2518.0,provisório
+A8,15,Backup a gás natural em data centers,Energia estacionária,0.0,0.0,0,63659.0,provisório
+A8,16,Shore power (energia em terra para navios),Energia estacionária,0.0,0.0,0,66.0,provisório
+A8,17,Compressão portátil de purgas de gás (Purga Zero),Energia estacionária,0.0,0.0,0,-64.58,provisório
+A8,18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),Resíduos,198878.99252388487,563864.2246423988,129,237.0,provisório
+A8,19,Biometanização de resíduos de grandes geradores,Resíduos,3242.4466331089243,40444.96401994391,129,649.0,provisório
+A8,20,Universalização do esgotamento sanitário,Saneamento,80770.32054667985,113752.34554717742,129,293.0,provisório
+A8,21,Urbanização de assentamentos precários (Morar Carioca),Saneamento e habitação,0.0,0.0,0,4664.0,provisório
+A8,22,Reflorestamento de Mata Atlântica (Refloresta Rio),Soluções baseadas na natureza,0.0,0.0,0,388.0,provisório

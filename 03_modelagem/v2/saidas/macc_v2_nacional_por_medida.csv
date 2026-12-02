@@ -1,0 +1,23 @@
+﻿id_medida,medida,setor,potencial_base_Mt,potencial_teto_Mt,potencial_teto_liquido_Mt,bruto_base_Mt,bruto_teto_Mt,municipios_com_potencial,municipios_sem_indicador,mun_limitados_teto_medida_base,mun_limitados_teto_medida_teto,mun_limitados_teto_subsetor_base,mun_limitados_teto_subsetor_teto,calculavel_fora_do_rio,status
+1,Expansão da frota BRT (ônibus Euro VI),Transportes,0.022248,0.022248,0.0,0.022248,0.022248,1,40,0,0,0,0,0,pendente — sem indicador de estoque local
+2,Eletrificação do BRT,Transportes,0.013833999999959998,0.06618619607824,0.06618619607824,0.013833999999959998,0.06618619607824,1,40,0,0,0,0,0,pendente — sem indicador de estoque local
+3,Ampliação do BRS (faixas exclusivas),Transportes,0.33446194791889006,0.5776822243205516,0.5776822243205516,0.33446194791889006,0.5779502460038419,310,0,0,0,0,7,1,provisório — proxy
+4,Eletrificação do SPPO (ônibus municipais),Transportes,2.927969153846453,11.541473637194255,11.541473637194255,2.934540781963714,11.63838874126809,4122,0,8,99,11,235,1,provisório — proxy
+5,Eletrificação do ônibus escolar,Transportes,0.00242899999992,0.0121449999996,0.0121449999996,0.00242899999992,0.0121449999996,1,5569,0,0,0,0,0,pendente — sem indicador de estoque local
+6,Eletrificação de táxis,Transportes,1.753636749409085,12.066561461192926,12.066561461192926,1.7536806706173391,12.10250104406438,4122,0,1,21,11,235,1,provisório — proxy
+7,Eletropostos públicos (Eletroposto Carioca),Transportes,0.22364741960126178,2.00133401580556,0.22364741960126178,0.22365391177177787,2.006175588592847,4122,0,0,1,11,235,1,provisório — proxy
+8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),Transportes,0.30724600894742904,2.304345067105718,2.304345067105718,0.30724600894742904,2.304345067105718,302,0,0,0,0,0,1,provisório — proxy
+9,Extensão do VLT,Transportes,0.007224999999974,0.007224999999974,0.007224999999974,0.007224999999974,0.007224999999974,1,40,0,0,0,0,0,pendente — sem indicador de estoque local
+10,VLP elétrico guiado,Transportes,0.0020829999999018,0.0020829999999018,0.0020829999999018,0.0020829999999018,0.0020829999999018,1,40,0,0,0,0,0,pendente — sem indicador de estoque local
+11,Ciclovias (CicloRIO),Transportes,0.08554905195835619,0.08554905195835619,0.08554905195835619,0.08555104768971035,0.08555104768971035,5064,0,0,0,11,11,1,provisório — proxy
+12,Bicicletas compartilhadas (BikeRIO),Transportes,0.013190506646679718,0.013190506646679718,0.013190506646679718,0.013190506646679718,0.013190506646679718,302,0,0,0,0,0,1,provisório — proxy
+13,Geração fotovoltaica distribuída (Solário Carioca),Energia estacionária,0.8937717332395748,3.5750869329582993,3.5750869329582993,0.8937717332395748,3.5750869329582993,5570,0,0,0,0,0,1,provisório — proxy
+14,Iluminação pública LED,Energia estacionária,0.0743617585603714,0.09152216438199556,0.09152216438199556,0.0743617585603714,0.09152216438199556,5570,0,0,0,0,0,1,provisório — proxy
+15,Backup a gás natural em data centers,Energia estacionária,0.004938,0.004938,0.004938,0.004938,0.004938,1,613,0,0,0,0,0,pendente — sem indicador de estoque local
+16,Shore power (energia em terra para navios),Energia estacionária,0.009947000000280001,0.01432841666707,0.01432841666707,0.009947000000280001,0.01432841666707,1,1302,0,0,0,0,0,pendente — sem indicador de estoque local
+17,Compressão portátil de purgas de gás (Purga Zero),Energia estacionária,0.041365,0.13786367116999998,0.13786367116999998,0.041365,0.13786367116999998,1,1996,0,0,0,0,0,pendente — sem indicador de estoque local
+18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),Resíduos,18.020750650001652,51.54270515882668,51.54270515882668,18.05175359157343,54.1552607747203,5570,0,6,1404,6,1480,1,provisório — derivado; per capita de RSU do Rio aplicado a todos
+19,Biometanização de resíduos de grandes geradores,Resíduos,0.2752843989700535,3.4394045917601965,3.164120192790143,0.27538083810405367,3.5543098795381205,4122,0,0,1,6,1480,1,provisório — proxy; per capita de RSU do Rio aplicado a todos
+20,Universalização do esgotamento sanitário,Saneamento,4.786121641242497,6.654169411964359,6.654169411964359,4.786309970333937,6.897091812491084,5566,0,5,1104,0,0,1,"provisório — estoque por tipo de esgotamento (Censo 2022, domicílios); fator só vale para soluções precárias"
+21,Urbanização de assentamentos precários (Morar Carioca),Saneamento e habitação,0.022514,0.23370882839999998,0.006435972,0.022514,0.23370882839999998,1,3259,0,0,0,0,0,pendente — sem indicador de estoque local
+22,Reflorestamento de Mata Atlântica (Refloresta Rio),Soluções baseadas na natureza,0.012402999996,0.08268666663999999,0.046980666639999995,0.012402999996,0.08268666663999999,1,5569,0,0,0,0,0,pendente — sem indicador de estoque local
