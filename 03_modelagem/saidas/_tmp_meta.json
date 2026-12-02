@@ -1,0 +1,1 @@
+{"k": 7, "n_componentes": 5, "variaveis": ["log_populacao", "log_densidade", "pct_pop_urbana", "log_pib_per_capita", "pct_vab_agro", "pct_emp_industria_2010", "pct_esgoto_rede", "pct_agua_rede", "pct_lixo_coletado"], "ARI_kmeans_ward": 0.4115966452211919, "ARI_kmeans_gmm": 0.3098447259688932}
