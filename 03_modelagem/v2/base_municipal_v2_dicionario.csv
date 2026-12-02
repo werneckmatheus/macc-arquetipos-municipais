@@ -1,0 +1,84 @@
+﻿coluna,fonte,status
+codigo_ibge,"IBGE, SIDRA 5938/6803 (censo_pib_oficial_extras.csv)",ok
+nome,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+uf,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+regiao,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+populacao,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+area_km2,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+densidade_hab_km2,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+pct_pop_urbana,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+pct_esgoto_rede,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+pct_agua_rede,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+pct_lixo_coletado,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+taxa_alfabetizacao,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+pib_mil_reais,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+pib_per_capita,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+pct_vab_agro,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+log_pib_per_capita,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+log_densidade,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+esgoto_adequado,"IBGE, Censo 2022 e PIB dos Municípios 2021 via SIDRA (01_dados/processados/censo_pib_oficial.csv)",ok
+pct_agua_rede_com_ligacao,"IBGE, SIDRA 5938/6803 (censo_pib_oficial_extras.csv)",ok
+pct_vab_industria,"IBGE, SIDRA 5938/6803 (censo_pib_oficial_extras.csv)",ok
+pib_mil_reais_2023,"IBGE, SIDRA 5938/6803 (censo_pib_oficial_extras.csv)",ok
+latitude,kelvins/municipios-brasileiros (GitHub),ok
+longitude,kelvins/municipios-brasileiros (GitHub),ok
+capital,kelvins/municipios-brasileiros (GitHub),ok
+dom_total,"IBGE, Censo 2022, SIDRA 6805 (JSON bruto em 01_dados/brutos/novos; derivado neste script)",ok
+pct_esgoto_precario,"IBGE, Censo 2022, SIDRA 6805 (JSON bruto em 01_dados/brutos/novos; derivado neste script)",ok
+pct_esgoto_fossa_septica,"IBGE, Censo 2022, SIDRA 6805 (JSON bruto em 01_dados/brutos/novos; derivado neste script)",ok
+emis_energia,"SEEG 14.0 Municípios, 2025, tCO2e GWP-AR5, só emissões brutas (seeg_municipios.csv)",ok (valores negativos em disposição final mantidos como vieram)
+emis_transportes,"SEEG 14.0 Municípios, 2025, tCO2e GWP-AR5, só emissões brutas (seeg_municipios.csv)",ok (valores negativos em disposição final mantidos como vieram)
+emis_residuos,"SEEG 14.0 Municípios, 2025, tCO2e GWP-AR5, só emissões brutas (seeg_municipios.csv)",ok (valores negativos em disposição final mantidos como vieram)
+emis_ippu,"SEEG 14.0 Municípios, 2025, tCO2e GWP-AR5, só emissões brutas (seeg_municipios.csv)",ok (valores negativos em disposição final mantidos como vieram)
+emis_agro,"SEEG 14.0 Municípios, 2025, tCO2e GWP-AR5, só emissões brutas (seeg_municipios.csv)",ok (valores negativos em disposição final mantidos como vieram)
+emis_mut,"SEEG 14.0 Municípios, 2025, tCO2e GWP-AR5, só emissões brutas (seeg_municipios.csv)",ok (valores negativos em disposição final mantidos como vieram)
+emis_total,"SEEG 14.0 Municípios, 2025, tCO2e GWP-AR5, só emissões brutas (seeg_municipios.csv)",ok (valores negativos em disposição final mantidos como vieram)
+emis_transp_passageiros,"SEEG 14.0 Municípios, 2025, tCO2e GWP-AR5, só emissões brutas (seeg_municipios.csv)",ok (valores negativos em disposição final mantidos como vieram)
+emis_transp_carga,"SEEG 14.0 Municípios, 2025, tCO2e GWP-AR5, só emissões brutas (seeg_municipios.csv)",ok (valores negativos em disposição final mantidos como vieram)
+emis_res_efluentes_domesticos,"SEEG 14.0 Municípios, 2025, tCO2e GWP-AR5, só emissões brutas (seeg_municipios.csv)",ok (valores negativos em disposição final mantidos como vieram)
+emis_res_disposicao_final,"SEEG 14.0 Municípios, 2025, tCO2e GWP-AR5, só emissões brutas (seeg_municipios.csv)",ok (valores negativos em disposição final mantidos como vieram)
+emis_energia_edificacoes,"SEEG 14.0 Municípios, 2025, tCO2e GWP-AR5, só emissões brutas (seeg_municipios.csv)",ok (valores negativos em disposição final mantidos como vieram)
+remocoes_mut,"SEEG 14.0 Municípios, 2025, tCO2e GWP-AR5, só emissões brutas (seeg_municipios.csv)",ok (valores negativos em disposição final mantidos como vieram)
+frota_ano_mes,"SENATRAN, frota registrada por município e tipo, out/2026 (frota_municipios.csv)","ok (frota registrada, não circulante)"
+automoveis,"SENATRAN, frota registrada por município e tipo, out/2026 (frota_municipios.csv)","ok (frota registrada, não circulante)"
+motocicletas,"SENATRAN, frota registrada por município e tipo, out/2026 (frota_municipios.csv)","ok (frota registrada, não circulante)"
+onibus,"SENATRAN, frota registrada por município e tipo, out/2026 (frota_municipios.csv)","ok (frota registrada, não circulante)"
+micro_onibus,"SENATRAN, frota registrada por município e tipo, out/2026 (frota_municipios.csv)","ok (frota registrada, não circulante)"
+caminhoes,"SENATRAN, frota registrada por município e tipo, out/2026 (frota_municipios.csv)","ok (frota registrada, não circulante)"
+frota_total,"SENATRAN, frota registrada por município e tipo, out/2026 (frota_municipios.csv)","ok (frota registrada, não circulante)"
+motonetas,"SENATRAN, frota registrada por município e tipo, out/2026 (frota_municipios.csv)","ok (frota registrada, não circulante)"
+caminhoes_trator,"SENATRAN, frota registrada por município e tipo, out/2026 (frota_municipios.csv)","ok (frota registrada, não circulante)"
+caminhonetes,"SENATRAN, frota registrada por município e tipo, out/2026 (frota_municipios.csv)","ok (frota registrada, não circulante)"
+camionetas,"SENATRAN, frota registrada por município e tipo, out/2026 (frota_municipios.csv)","ok (frota registrada, não circulante)"
+utilitarios,"SENATRAN, frota registrada por município e tipo, out/2026 (frota_municipios.csv)","ok (frota registrada, não circulante)"
+nivel_hierarquia,"IBGE, REGIC 2018, cópia do Wayback Machine (regic_municipios.csv)",ok (conferir com o arquivo oficial do IBGE)
+nivel_ordem,"IBGE, REGIC 2018, cópia do Wayback Machine (regic_municipios.csv)",ok (conferir com o arquivo oficial do IBGE)
+nivel_codigo,"IBGE, REGIC 2018, cópia do Wayback Machine (regic_municipios.csv)",ok (conferir com o arquivo oficial do IBGE)
+cod_cidade_regic,"IBGE, REGIC 2018, cópia do Wayback Machine (regic_municipios.csv)",ok (conferir com o arquivo oficial do IBGE)
+nome_cidade_regic,"IBGE, REGIC 2018, cópia do Wayback Machine (regic_municipios.csv)",ok (conferir com o arquivo oficial do IBGE)
+em_arranjo_populacional,"IBGE, REGIC 2018, cópia do Wayback Machine (regic_municipios.csv)",ok (conferir com o arquivo oficial do IBGE)
+regic_status,"IBGE, REGIC 2018, cópia do Wayback Machine (regic_municipios.csv)",ok (conferir com o arquivo oficial do IBGE)
+pct_emp_industria_2010,Atlas Brasil 2010 via abjData (base do v1; não usado no v2),só para comparação
+ano_seeg,derivada neste script,ok
+log_populacao,derivada neste script,ok
+pop_urbana,derivada neste script,ok
+pop_com_coleta,derivada neste script,ok
+pop_sem_rede_esgoto,derivada neste script: populacao × (1 − pct_esgoto_rede/100),provisório (limite superior: inclui fossa séptica)
+pop_esgoto_precario,derivada neste script: populacao × % de DOMICÍLIOS em solução precária,provisório (supõe o mesmo nº de moradores por domicílio)
+regic_classe,derivada neste script,ok
+seeg_disposicao_confiavel,derivada neste script,ok
+teto_seeg_transp_passageiros,"derivada neste script: emissão SEEG do subsetor, vazio quando <= 0",provisório (teto só onde o dado é positivo)
+teto_seeg_transp_carga,"derivada neste script: emissão SEEG do subsetor, vazio quando <= 0",provisório (teto só onde o dado é positivo)
+teto_seeg_disposicao_final,"derivada neste script: emissão SEEG do subsetor, vazio quando <= 0",provisório (teto só onde o dado é positivo)
+teto_seeg_efluentes_domesticos,"derivada neste script: emissão SEEG do subsetor, vazio quando <= 0",provisório (teto só onde o dado é positivo)
+emis_pc_transportes,derivada neste script,ok
+emis_pc_energia_exc_transportes,derivada neste script,ok
+emis_pc_disposicao_tratada,derivada neste script; disposição <= 0 imputada pela mediana per capita da UF,provisório (tratamento de 27 municípios)
+emis_pc_residuos_tratado,derivada neste script; disposição <= 0 imputada pela mediana per capita da UF,provisório (tratamento de 27 municípios)
+emis_pc_agro,derivada neste script,ok
+emis_pc_mut,derivada neste script,ok
+auto_por_mil_hab,derivada neste script,ok
+moto_por_mil_hab,derivada neste script,ok
+onibus_por_mil_hab,derivada neste script,ok
+caminhao_por_mil_hab,derivada neste script,ok
+status_dados,derivada neste script,ok

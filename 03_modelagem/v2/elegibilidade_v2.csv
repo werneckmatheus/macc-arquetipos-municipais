@@ -1,0 +1,23 @@
+﻿id,medida,A1,A2,A3,A4,A5,A6,A7,A8,status,fonte,pop_minima,fonte_pop_minima
+1,Expansão da frota BRT (ônibus Euro VI),S,N,C,N,N,N,N,N,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,500000.0,limiar provisório do protótipo (escala mínima de sistemas de média e alta capacidade); a calibrar
+2,Eletrificação do BRT,S,N,C,N,N,N,N,N,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,500000.0,limiar provisório do protótipo (escala mínima de sistemas de média e alta capacidade); a calibrar
+3,Ampliação do BRS (faixas exclusivas),S,S,S,N,C,N,N,N,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,100000.0,limiar provisório do protótipo (escala mínima de sistemas de média e alta capacidade); a calibrar
+4,Eletrificação do SPPO (ônibus municipais),S,S,S,C,C,N,N,C,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+5,Eletrificação do ônibus escolar,S,S,S,S,S,S,S,S,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+6,Eletrificação de táxis,S,S,S,S,C,N,N,S,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+7,Eletropostos públicos (Eletroposto Carioca),S,S,S,S,C,N,N,S,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),S,C,N,N,N,N,N,N,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,100000.0,limiar provisório do protótipo (escala mínima de sistemas de média e alta capacidade); a calibrar
+9,Extensão do VLT,S,N,N,N,N,N,N,N,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,500000.0,limiar provisório do protótipo (escala mínima de sistemas de média e alta capacidade); a calibrar
+10,VLP elétrico guiado,S,N,N,N,N,N,N,N,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,500000.0,limiar provisório do protótipo (escala mínima de sistemas de média e alta capacidade); a calibrar
+11,Ciclovias (CicloRIO),S,S,S,S,S,C,N,S,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+12,Bicicletas compartilhadas (BikeRIO),S,C,C,N,N,N,N,N,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,100000.0,limiar provisório do protótipo (escala mínima de sistemas de média e alta capacidade); a calibrar
+13,Geração fotovoltaica distribuída (Solário Carioca),S,S,S,S,S,S,S,S,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+14,Iluminação pública LED,S,S,S,S,S,S,S,S,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+15,Backup a gás natural em data centers,S,N,N,N,N,N,N,N,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+16,Shore power (energia em terra para navios),C,C,N,N,N,N,N,N,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+17,Compressão portátil de purgas de gás (Purga Zero),S,C,C,N,N,N,N,N,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),S,C,C,C,C,C,C,C,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+19,Biometanização de resíduos de grandes geradores,S,S,S,C,C,N,N,C,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+20,Universalização do esgotamento sanitário,S,S,S,S,S,S,S,S,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+21,Urbanização de assentamentos precários (Morar Carioca),S,C,C,N,C,N,N,N,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
+22,Reflorestamento de Mata Atlântica (Refloresta Rio),S,S,S,S,S,S,S,S,provisório,regras S/C/N do v1 herdadas via mapeamento_elegibilidade_v1_v2.csv,,
