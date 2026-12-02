@@ -1,0 +1,5 @@
+__pycache__/
+*.pkl
+.pytest_cache/
+01_dados/brutos/novos/
+03_modelagem/v2/macc_sintetica_v2_municipios.csv
