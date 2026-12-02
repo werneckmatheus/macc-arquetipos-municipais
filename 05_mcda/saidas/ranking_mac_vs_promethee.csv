@@ -1,0 +1,23 @@
+﻿id,medida,mac_r_por_t,abatimento_t_ano,pos_MAC,fluxo_liquido | Pesos iguais,pos_PROMETHEE | Pesos iguais,pos_TOPSIS | Pesos iguais,fluxo_liquido | Restrição orçamentária,pos_PROMETHEE | Restrição orçamentária,pos_TOPSIS | Restrição orçamentária,fluxo_liquido | Saúde e equidade,pos_PROMETHEE | Saúde e equidade,pos_TOPSIS | Saúde e equidade,fluxo_liquido | Descarbonização máxima,pos_PROMETHEE | Descarbonização máxima,pos_TOPSIS | Descarbonização máxima,status
+13,Geração fotovoltaica distribuída (Solário Carioca),-8145.0,27336,1,0.0587,11,4,0.1704,5,3,-0.0481,13,13,0.0566,8,4,demonstração — insumos provisórios/ilustrativos
+1,Expansão da frota BRT (ônibus Euro VI),-4356.0,22248,2,0.1555,5,6,0.203,3,4,0.2195,3,3,0.0856,6,6,demonstração — insumos provisórios/ilustrativos
+11,Ciclovias (CicloRIO),-3706.0,3061,3,0.1172,8,8,0.2035,2,5,0.1441,8,8,-0.0112,11,7,demonstração — insumos provisórios/ilustrativos
+7,Eletropostos públicos (Eletroposto Carioca),-2949.0,7645,4,-0.1413,17,15,-0.0336,15,10,-0.2205,20,18,-0.1526,17,14,demonstração — insumos provisórios/ilustrativos
+14,Iluminação pública LED,-2518.0,2602,5,-0.0203,13,13,0.1119,10,6,-0.0955,14,15,-0.0969,15,13,demonstração — insumos provisórios/ilustrativos
+8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),-2450.0,9746,6,-0.0532,14,14,-0.0229,14,13,-0.0105,11,11,-0.0932,14,11,demonstração — insumos provisórios/ilustrativos
+6,Eletrificação de táxis,-800.0,65336,7,0.0154,12,11,0.0416,13,8,-0.0217,12,12,0.1992,4,5,demonstração — insumos provisórios/ilustrativos
+3,Ampliação do BRS (faixas exclusivas),-709.0,14569,8,0.1205,7,9,0.1881,4,7,0.1461,7,9,0.0253,9,10,demonstração — insumos provisórios/ilustrativos
+2,Eletrificação do BRT,-418.0,13834,9,0.0743,10,10,0.0797,11,12,0.1708,6,5,-0.0059,10,12,demonstração — insumos provisórios/ilustrativos
+17,Compressão portátil de purgas de gás (Purga Zero),-64.58,41365,10,-0.2165,20,18,-0.1573,19,16,-0.318,21,21,-0.0555,13,9,demonstração — insumos provisórios/ilustrativos
+16,Shore power (energia em terra para navios),66.0,9947,11,-0.152,18,16,-0.139,18,17,-0.1221,16,14,-0.1554,18,16,demonstração — insumos provisórios/ilustrativos
+18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),237.0,601155,12,0.1349,6,1,0.1184,8,1,0.05,10,1,0.4369,2,1,demonstração — insumos provisórios/ilustrativos
+20,Universalização do esgotamento sanitário,293.0,213305,13,0.3371,1,2,0.2478,1,2,0.2761,1,2,0.5248,1,2,demonstração — insumos provisórios/ilustrativos
+22,Reflorestamento de Mata Atlântica (Refloresta Rio),388.0,12403,14,0.2,2,3,0.1372,6,11,0.1415,9,10,0.0636,7,8,demonstração — insumos provisórios/ilustrativos
+19,Biometanização de resíduos de grandes geradores,649.0,9801,15,-0.1106,15,17,-0.0387,16,15,-0.1497,18,16,-0.1316,16,18,demonstração — insumos provisórios/ilustrativos
+4,Eletrificação do SPPO (ônibus municipais),776.0,75701,16,0.1631,4,7,0.1284,7,9,0.224,2,4,0.3331,3,3,demonstração — insumos provisórios/ilustrativos
+5,Eletrificação do ônibus escolar,1545.0,2429,17,0.0923,9,12,0.1129,9,14,0.1815,5,6,-0.0353,12,17,demonstração — insumos provisórios/ilustrativos
+21,Urbanização de assentamentos precários (Morar Carioca),4664.0,22514,18,0.1952,3,5,0.0632,12,18,0.1909,4,7,0.0962,5,15,demonstração — insumos provisórios/ilustrativos
+12,Bicicletas compartilhadas (BikeRIO),7143.0,737,19,-0.1225,16,19,-0.0729,17,19,-0.1568,19,19,-0.1809,19,19,demonstração — insumos provisórios/ilustrativos
+9,Extensão do VLT,22252.0,7225,20,-0.2165,19,20,-0.361,20,20,-0.1085,15,17,-0.2477,20,20,demonstração — insumos provisórios/ilustrativos
+10,VLP elétrico guiado,28393.0,2083,21,-0.2406,21,21,-0.4022,21,21,-0.1229,17,20,-0.2835,21,21,demonstração — insumos provisórios/ilustrativos
+15,Backup a gás natural em data centers,63659.0,4938,22,-0.3907,22,22,-0.5784,22,22,-0.3701,22,22,-0.3716,22,22,demonstração — insumos provisórios/ilustrativos

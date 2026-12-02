@@ -1,0 +1,23 @@
+﻿id,medida,b_pos1,peso_central_C1,peso_central_C2,peso_central_C3,peso_central_C4,peso_central_C5,peso_central_C6,status
+1,Expansão da frota BRT (ônibus Euro VI),0.0858,0.2149,0.0805,0.2529,0.1608,0.075,0.2158,demonstração — insumos provisórios/ilustrativos
+2,Eletrificação do BRT,0.0194,0.149,0.0628,0.4519,0.1044,0.1005,0.1315,demonstração — insumos provisórios/ilustrativos
+3,Ampliação do BRS (faixas exclusivas),0.0303,0.1435,0.068,0.1701,0.1935,0.0741,0.3509,demonstração — insumos provisórios/ilustrativos
+4,Eletrificação do SPPO (ônibus municipais),0.0827,0.1367,0.1869,0.3976,0.0983,0.0873,0.0932,demonstração — insumos provisórios/ilustrativos
+5,Eletrificação do ônibus escolar,0.035,0.1353,0.0603,0.2992,0.1921,0.0783,0.2348,demonstração — insumos provisórios/ilustrativos
+6,Eletrificação de táxis,0.0003,0.242,0.2513,0.2997,0.0543,0.0468,0.106,demonstração — insumos provisórios/ilustrativos
+7,Eletropostos públicos (Eletroposto Carioca),0.0,,,,,,,demonstração — insumos provisórios/ilustrativos
+8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),0.0012,0.284,0.0301,0.434,0.051,0.0926,0.1084,demonstração — insumos provisórios/ilustrativos
+9,Extensão do VLT,0.0,,,,,,,demonstração — insumos provisórios/ilustrativos
+10,VLP elétrico guiado,0.0,,,,,,,demonstração — insumos provisórios/ilustrativos
+11,Ciclovias (CicloRIO),0.0391,0.2085,0.0618,0.1511,0.1828,0.074,0.3218,demonstração — insumos provisórios/ilustrativos
+12,Bicicletas compartilhadas (BikeRIO),0.0001,0.0965,0.0006,0.127,0.0415,0.0729,0.6615,demonstração — insumos provisórios/ilustrativos
+13,Geração fotovoltaica distribuída (Solário Carioca),0.0216,0.4349,0.0795,0.0591,0.0872,0.0884,0.2509,demonstração — insumos provisórios/ilustrativos
+14,Iluminação pública LED,0.0005,0.2265,0.0219,0.0758,0.0879,0.1246,0.4633,demonstração — insumos provisórios/ilustrativos
+15,Backup a gás natural em data centers,0.0,,,,,,,demonstração — insumos provisórios/ilustrativos
+16,Shore power (energia em terra para navios),0.0,,,,,,,demonstração — insumos provisórios/ilustrativos
+17,Compressão portátil de purgas de gás (Purga Zero),0.0,,,,,,,demonstração — insumos provisórios/ilustrativos
+18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),0.0225,0.151,0.4266,0.1228,0.0846,0.0863,0.1287,demonstração — insumos provisórios/ilustrativos
+19,Biometanização de resíduos de grandes geradores,0.0,,,,,,,demonstração — insumos provisórios/ilustrativos
+20,Universalização do esgotamento sanitário,0.497,0.1591,0.2337,0.1152,0.1811,0.1766,0.1342,demonstração — insumos provisórios/ilustrativos
+21,Urbanização de assentamentos precários (Morar Carioca),0.0595,0.1009,0.0673,0.1327,0.228,0.3335,0.1377,demonstração — insumos provisórios/ilustrativos
+22,Reflorestamento de Mata Atlântica (Refloresta Rio),0.105,0.1584,0.0674,0.12,0.1492,0.294,0.211,demonstração — insumos provisórios/ilustrativos

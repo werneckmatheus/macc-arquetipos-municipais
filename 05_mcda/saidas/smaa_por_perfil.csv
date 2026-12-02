@@ -1,0 +1,89 @@
+﻿perfil,id,medida,b_pos1,aceit_top3,aceit_top5,posicao_media,n,concentracao_dirichlet,status
+Pesos iguais,1,Expansão da frota BRT (ônibus Euro VI),0.0484,0.3106,0.5964,5.1232,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,2,Eletrificação do BRT,0.002,0.0256,0.1104,9.243,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,3,Ampliação do BRS (faixas exclusivas),0.008,0.1034,0.3014,7.102,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,4,Eletrificação do SPPO (ônibus municipais),0.0288,0.3258,0.5646,5.419,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,5,Eletrificação do ônibus escolar,0.0106,0.0838,0.2316,7.933,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,6,Eletrificação de táxis,0.0002,0.0072,0.0444,11.2184,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,7,Eletropostos públicos (Eletroposto Carioca),0.0,0.0,0.0,16.869,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),0.0,0.0,0.0028,13.8778,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,9,Extensão do VLT,0.0,0.0,0.0,19.219,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,10,VLP elétrico guiado,0.0,0.0,0.0,19.7872,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,11,Ciclovias (CicloRIO),0.0084,0.0988,0.2756,7.3346,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,12,Bicicletas compartilhadas (BikeRIO),0.0,0.0,0.0,16.4882,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,13,Geração fotovoltaica distribuída (Solário Carioca),0.001,0.0326,0.1176,9.4144,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,14,Iluminação pública LED,0.0,0.0,0.0026,12.8064,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,15,Backup a gás natural em data centers,0.0,0.0,0.0,21.879,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,16,Shore power (energia em terra para navios),0.0,0.0,0.0002,16.7856,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,17,Compressão portátil de purgas de gás (Purga Zero),0.0,0.0,0.0,18.6148,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),0.0076,0.238,0.4356,6.6828,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,19,Biometanização de resíduos de grandes geradores,0.0,0.0,0.0,16.2034,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,20,Universalização do esgotamento sanitário,0.7926,0.946,0.9826,1.4278,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,21,Urbanização de assentamentos precários (Morar Carioca),0.0276,0.3608,0.6218,5.129,5000,50,demonstração — insumos provisórios/ilustrativos
+Pesos iguais,22,Reflorestamento de Mata Atlântica (Refloresta Rio),0.0648,0.4674,0.7124,4.4424,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,1,Expansão da frota BRT (ônibus Euro VI),0.1954,0.5462,0.7824,3.7318,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,2,Eletrificação do BRT,0.002,0.0188,0.0766,10.147,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,3,Ampliação do BRS (faixas exclusivas),0.043,0.3004,0.6048,5.061,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,4,Eletrificação do SPPO (ônibus municipais),0.0188,0.159,0.3092,7.6496,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,5,Eletrificação do ônibus escolar,0.0138,0.0876,0.2238,8.1292,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,6,Eletrificação de táxis,0.0002,0.01,0.0444,11.6098,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,7,Eletropostos públicos (Eletroposto Carioca),0.0,0.0,0.0008,14.6038,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),0.0,0.0008,0.0018,14.3808,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,9,Extensão do VLT,0.0,0.0,0.0,20.2754,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,10,VLP elétrico guiado,0.0,0.0,0.0,20.6816,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,11,Ciclovias (CicloRIO),0.1,0.4498,0.7178,4.284,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,12,Bicicletas compartilhadas (BikeRIO),0.0,0.0,0.0,16.294,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,13,Geração fotovoltaica distribuída (Solário Carioca),0.1074,0.3626,0.585,5.1994,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,14,Iluminação pública LED,0.0006,0.0212,0.1284,8.86,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,15,Backup a gás natural em data centers,0.0,0.0,0.0,21.9858,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,16,Shore power (energia em terra para navios),0.0,0.0,0.0,17.663,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,17,Compressão portátil de purgas de gás (Purga Zero),0.0,0.0,0.0,18.004,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),0.0162,0.1616,0.3002,8.0168,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,19,Biometanização de resíduos de grandes geradores,0.0,0.0,0.0,15.104,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,20,Universalização do esgotamento sanitário,0.4724,0.7256,0.8586,2.7506,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,21,Urbanização de assentamentos precários (Morar Carioca),0.0002,0.01,0.047,11.3806,5000,50,demonstração — insumos provisórios/ilustrativos
+Restrição orçamentária,22,Reflorestamento de Mata Atlântica (Refloresta Rio),0.03,0.1464,0.3192,7.1878,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,1,Expansão da frota BRT (ônibus Euro VI),0.1998,0.5102,0.7362,3.9602,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,2,Eletrificação do BRT,0.0394,0.214,0.4446,6.0972,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,3,Ampliação do BRS (faixas exclusivas),0.0386,0.1752,0.3752,6.6024,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,4,Eletrificação do SPPO (ônibus municipais),0.1438,0.4616,0.6746,4.3888,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,5,Eletrificação do ônibus escolar,0.1036,0.3296,0.5614,5.211,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,6,Eletrificação de táxis,0.0,0.0014,0.0194,12.476,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,7,Eletropostos públicos (Eletroposto Carioca),0.0,0.0,0.0,18.6372,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),0.0,0.0042,0.027,12.0688,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,9,Extensão do VLT,0.0,0.0002,0.0018,15.5512,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,10,VLP elétrico guiado,0.0,0.0,0.0006,16.0406,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,11,Ciclovias (CicloRIO),0.0346,0.1728,0.3702,6.7358,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,12,Bicicletas compartilhadas (BikeRIO),0.0,0.0,0.0,17.2634,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,13,Geração fotovoltaica distribuída (Solário Carioca),0.0,0.0006,0.0068,13.04,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,14,Iluminação pública LED,0.0,0.0,0.0008,14.7014,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,15,Backup a gás natural em data centers,0.0,0.0,0.0,21.5052,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,16,Shore power (energia em terra para navios),0.0,0.0002,0.0008,15.2174,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,17,Compressão portátil de purgas de gás (Purga Zero),0.0,0.0,0.0,20.4718,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),0.0028,0.0374,0.1142,10.0788,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,19,Biometanização de resíduos de grandes geradores,0.0,0.0,0.0,16.9698,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,20,Universalização do esgotamento sanitário,0.3572,0.6624,0.8298,3.1258,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,21,Urbanização de assentamentos precários (Morar Carioca),0.0442,0.2624,0.4798,5.898,5000,50,demonstração — insumos provisórios/ilustrativos
+Saúde e equidade,22,Reflorestamento de Mata Atlântica (Refloresta Rio),0.036,0.1678,0.3568,6.9592,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,1,Expansão da frota BRT (ônibus Euro VI),0.0,0.0036,0.3888,6.2668,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,2,Eletrificação do BRT,0.0,0.0,0.0092,10.5426,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,3,Ampliação do BRS (faixas exclusivas),0.0,0.0,0.0302,9.0578,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,4,Eletrificação do SPPO (ônibus municipais),0.0046,0.9492,0.996,2.9918,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,5,Eletrificação do ônibus escolar,0.0,0.0,0.0046,11.7518,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,6,Eletrificação de táxis,0.0,0.0344,0.8996,4.3818,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,7,Eletropostos públicos (Eletroposto Carioca),0.0,0.0,0.0,17.1048,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,8,Hubs logísticos com caminhões elétricos (Laneshift E-Truck Hubs),0.0,0.0,0.0,14.5632,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,9,Extensão do VLT,0.0,0.0,0.0,19.7738,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,10,VLP elétrico guiado,0.0,0.0,0.0,20.6266,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,11,Ciclovias (CicloRIO),0.0,0.0004,0.0066,10.8846,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,12,Bicicletas compartilhadas (BikeRIO),0.0,0.0,0.0,18.3596,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,13,Geração fotovoltaica distribuída (Solário Carioca),0.0,0.0018,0.1918,7.4342,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,14,Iluminação pública LED,0.0,0.0,0.0,14.7778,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,15,Backup a gás natural em data centers,0.0,0.0,0.0,21.9112,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,16,Shore power (energia em terra para navios),0.0,0.0,0.0,16.8608,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,17,Compressão portátil de purgas de gás (Purga Zero),0.0,0.0,0.0112,11.646,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,18,Tratamento de resíduos com recuperação energética (Lixo Zero UTM + WTE),0.0896,0.9978,0.9998,1.9844,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,19,Biometanização de resíduos de grandes geradores,0.0,0.0,0.0,16.4614,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,20,Universalização do esgotamento sanitário,0.9058,1.0,1.0,1.0976,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,21,Urbanização de assentamentos precários (Morar Carioca),0.0,0.0076,0.3224,6.7452,5000,50,demonstração — insumos provisórios/ilustrativos
+Descarbonização máxima,22,Reflorestamento de Mata Atlântica (Refloresta Rio),0.0,0.0052,0.1398,7.7762,5000,50,demonstração — insumos provisórios/ilustrativos

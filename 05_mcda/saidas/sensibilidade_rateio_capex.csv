@@ -1,0 +1,10 @@
+﻿fracao_custo_atribuida_ao_carbono,id,medida,mac_r_por_t,pos_MAC,pos_PROMETHEE | Pesos iguais,fluxo_liquido | Pesos iguais,pos_PROMETHEE | Restrição orçamentária,fluxo_liquido | Restrição orçamentária,pos_PROMETHEE | Saúde e equidade,fluxo_liquido | Saúde e equidade,pos_PROMETHEE | Descarbonização máxima,fluxo_liquido | Descarbonização máxima,status
+1.0,9,Extensão do VLT,22252.0,20,19,-0.2165,20,-0.361,15,-0.1085,20,-0.2477,"análise de sensibilidade — rateio hipotético, não é resultado"
+1.0,20,Universalização do esgotamento sanitário,293.0,13,1,0.3371,1,0.2478,1,0.2761,1,0.5248,"análise de sensibilidade — rateio hipotético, não é resultado"
+1.0,21,Urbanização de assentamentos precários (Morar Carioca),4664.0,18,3,0.1952,12,0.0632,4,0.1909,5,0.0962,"análise de sensibilidade — rateio hipotético, não é resultado"
+0.5,9,Extensão do VLT,11126.0,20,17,-0.145,20,-0.2108,14,-0.0656,19,-0.1833,"análise de sensibilidade — rateio hipotético, não é resultado"
+0.5,20,Universalização do esgotamento sanitário,146.5,12,1,0.333,1,0.2392,1,0.2736,1,0.5211,"análise de sensibilidade — rateio hipotético, não é resultado"
+0.5,21,Urbanização de assentamentos precários (Morar Carioca),2332.0,18,2,0.2066,11,0.0871,4,0.1978,5,0.1064,"análise de sensibilidade — rateio hipotético, não é resultado"
+0.25,9,Extensão do VLT,5563.0,19,15,-0.1081,18,-0.1333,13,-0.0434,17,-0.1501,"análise de sensibilidade — rateio hipotético, não é resultado"
+0.25,20,Universalização do esgotamento sanitário,73.25,12,1,0.331,1,0.2349,1,0.2724,1,0.5193,"análise de sensibilidade — rateio hipotético, não é resultado"
+0.25,21,Urbanização de assentamentos precários (Morar Carioca),1166.0,17,2,0.211,11,0.0963,4,0.2004,5,0.1104,"análise de sensibilidade — rateio hipotético, não é resultado"
